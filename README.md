@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | [Nov 24](#2026-11-24) | [Nov 23](#2026-11-23) | [Nov 22](#2026-11-22) | [Nov 21](#2026-11-21)
+Recent: [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | [Nov 24](#2026-11-24) | [Nov 23](#2026-11-23) | [Nov 22](#2026-11-22)
 
-### [2026](data/2026/) (329/331 days)
+### [2026](data/2026/) (330/332 days)
 
-[**November**](data/2026/11/) (27/27)
+[**November**](data/2026/11/) (28/28)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,7 +25,7 @@ Recent: [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | 
 | [**2**](#2026-11-02) | [**3**](#2026-11-03) | [**4**](#2026-11-04) | [**5**](#2026-11-05) | [**6**](#2026-11-06) | [**7**](#2026-11-07) | [**8**](#2026-11-08) |
 | [**9**](#2026-11-09) | [**10**](#2026-11-10) | [**11**](#2026-11-11) | [**12**](#2026-11-12) | [**13**](#2026-11-13) | [**14**](#2026-11-14) | [**15**](#2026-11-15) |
 | [**16**](#2026-11-16) | [**17**](#2026-11-17) | [**18**](#2026-11-18) | [**19**](#2026-11-19) | [**20**](#2026-11-20) | [**21**](#2026-11-21) | [**22**](#2026-11-22) |
-| [**23**](#2026-11-23) | [**24**](#2026-11-24) | [**25**](#2026-11-25) | [**26**](#2026-11-26) | [**27**](#2026-11-27) |  |  |
+| [**23**](#2026-11-23) | [**24**](#2026-11-24) | [**25**](#2026-11-25) | [**26**](#2026-11-26) | [**27**](#2026-11-27) | [**28**](#2026-11-28) |  |
 
 [**October**](data/2026/10/) (29/31)
 
@@ -2185,6 +2185,21 @@ Recent: [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | 
 </details>
 
 ---
+
+## 2026-11-28
+
+*Saturday*
+
+1. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (github.com) - 78 points by [p2detar](https://news.ycombinator.com/user?id=p2detar), [36 comments](https://news.ycombinator.com/item?id=50682659)
+2. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) (consumerrights.wiki) - 1.0k points by [DeepLogin](https://news.ycombinator.com/user?id=DeepLogin), [405 comments](https://news.ycombinator.com/item?id=50676723)
+3. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) (tinysfo.com) - 217 points by [eiiot](https://news.ycombinator.com/user?id=eiiot), [90 comments](https://news.ycombinator.com/item?id=50681616)
+4. [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) (xinyadu.github.io) - 887 points by [abedelez](https://news.ycombinator.com/user?id=abedelez), [335 comments](https://news.ycombinator.com/item?id=50676390)
+5. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) (blog.adafruit.com) - 181 points by [jvanderbot](https://news.ycombinator.com/user?id=jvanderbot), [67 comments](https://news.ycombinator.com/item?id=50679708)
+6. [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) (twitter.com) - 566 points by [tosh](https://news.ycombinator.com/user?id=tosh), [221 comments](https://news.ycombinator.com/item?id=50678901)
+7. [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) (earthquake.usgs.gov) - 140 points by [dboreham](https://news.ycombinator.com/user?id=dboreham), [81 comments](https://news.ycombinator.com/item?id=50680175)
+8. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) (emailfa.st) - 213 points by [tombakerbuilds](https://news.ycombinator.com/user?id=tombakerbuilds), [153 comments](https://news.ycombinator.com/item?id=50681509)
+9. [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) (github.com) - 10 points by [uptownhr](https://news.ycombinator.com/user?id=uptownhr), [0 comments](https://news.ycombinator.com/item?id=50682897)
+10. [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18) (rishigoomar.com) - 40 points by [rgoomar](https://news.ycombinator.com/user?id=rgoomar), [3 comments](https://news.ycombinator.com/item?id=50658063)
 
 ## 2026-11-27
 

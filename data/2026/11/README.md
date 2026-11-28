@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in November 2026.
 
+- [2026-11-28 (Saturday)](#2026-11-28)
 - [2026-11-27 (Friday)](#2026-11-27)
 - [2026-11-26 (Thursday)](#2026-11-26)
 - [2026-11-25 (Wednesday)](#2026-11-25)
@@ -31,6 +32,21 @@ Top 10 Hacker News stories for each day in November 2026.
 - [2026-11-01 (Sunday)](#2026-11-01)
 
 ---
+
+## 2026-11-28
+
+*Saturday*
+
+1. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) (github.com) - 78 points by [p2detar](https://news.ycombinator.com/user?id=p2detar), [36 comments](https://news.ycombinator.com/item?id=50682659)
+2. [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) (consumerrights.wiki) - 1.0k points by [DeepLogin](https://news.ycombinator.com/user?id=DeepLogin), [405 comments](https://news.ycombinator.com/item?id=50676723)
+3. [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) (tinysfo.com) - 217 points by [eiiot](https://news.ycombinator.com/user?id=eiiot), [90 comments](https://news.ycombinator.com/item?id=50681616)
+4. [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) (xinyadu.github.io) - 887 points by [abedelez](https://news.ycombinator.com/user?id=abedelez), [335 comments](https://news.ycombinator.com/item?id=50676390)
+5. [Computer Disease (2020)](https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/) (blog.adafruit.com) - 181 points by [jvanderbot](https://news.ycombinator.com/user?id=jvanderbot), [67 comments](https://news.ycombinator.com/item?id=50679708)
+6. [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) (twitter.com) - 566 points by [tosh](https://news.ycombinator.com/user?id=tosh), [221 comments](https://news.ycombinator.com/item?id=50678901)
+7. [M 5.0 earthquake - 5 km SW of Manhattan Beach, CA](https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive) (earthquake.usgs.gov) - 140 points by [dboreham](https://news.ycombinator.com/user?id=dboreham), [81 comments](https://news.ycombinator.com/item?id=50680175)
+8. [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) (emailfa.st) - 213 points by [tombakerbuilds](https://news.ycombinator.com/user?id=tombakerbuilds), [153 comments](https://news.ycombinator.com/item?id=50681509)
+9. [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) (github.com) - 10 points by [uptownhr](https://news.ycombinator.com/user?id=uptownhr), [0 comments](https://news.ycombinator.com/item?id=50682897)
+10. [What Changes When You Upgrade from PostgreSQL 18 to 19](https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18) (rishigoomar.com) - 40 points by [rgoomar](https://news.ycombinator.com/user?id=rgoomar), [3 comments](https://news.ycombinator.com/item?id=50658063)
 
 ## 2026-11-27
 

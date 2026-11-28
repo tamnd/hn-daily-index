@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50682659,
+    "title": "PocketBase has moved off GitHub",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "score": 78,
+    "by": "p2detar",
+    "descendants": 36,
+    "time": 1795903935
+  },
+  {
+    "rank": 2,
+    "id": 50676723,
+    "title": "Audible removes download option for purchased audiobooks",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "score": 1004,
+    "by": "DeepLogin",
+    "descendants": 405,
+    "time": 1795866687
+  },
+  {
+    "rank": 3,
+    "id": 50681616,
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "url": "https://tinysfo.com/",
+    "score": 217,
+    "by": "eiiot",
+    "descendants": 90,
+    "time": 1795897177
+  },
+  {
+    "rank": 4,
+    "id": 50676390,
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "score": 887,
+    "by": "abedelez",
+    "descendants": 335,
+    "time": 1795862260
+  },
+  {
+    "rank": 5,
+    "id": 50679708,
+    "title": "Computer Disease (2020)",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "score": 181,
+    "by": "jvanderbot",
+    "descendants": 67,
+    "time": 1795885945
+  },
+  {
+    "rank": 6,
+    "id": 50678901,
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "score": 566,
+    "by": "tosh",
+    "descendants": 221,
+    "time": 1795881354
+  },
+  {
+    "rank": 7,
+    "id": 50680175,
+    "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+    "score": 140,
+    "by": "dboreham",
+    "descendants": 81,
+    "time": 1795888433
+  },
+  {
+    "rank": 8,
+    "id": 50681509,
+    "title": "Gmail \"Send as\" ends January 2027",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "score": 213,
+    "by": "tombakerbuilds",
+    "descendants": 153,
+    "time": 1795896457
+  },
+  {
+    "rank": 9,
+    "id": 50682897,
+    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+    "url": "https://github.com/Zabaca/peat",
+    "score": 10,
+    "by": "uptownhr",
+    "descendants": 0,
+    "time": 1795905560
+  },
+  {
+    "rank": 10,
+    "id": 50658063,
+    "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+    "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+    "score": 40,
+    "by": "rgoomar",
+    "descendants": 3,
+    "time": 1795717521
+  }
+]
