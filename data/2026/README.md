@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [November](11/) (28 days)
+- [November](11/) (29 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
 - [August](08/) (31 days)
@@ -15,6 +15,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-11-29
+
+*Sunday*
+
+1. [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) (github.com) - 229 points by [nettlin](https://news.ycombinator.com/user?id=nettlin), [126 comments](https://news.ycombinator.com/item?id=50692564)
+2. [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) (jannis.io) - 606 points by [amaccuish](https://news.ycombinator.com/user?id=amaccuish), [295 comments](https://news.ycombinator.com/item?id=50690685)
+3. [Banned from Google?](https://bannedfromgoogle.com/) (bannedfromgoogle.com) - 87 points by [ondas](https://news.ycombinator.com/user?id=ondas), [41 comments](https://news.ycombinator.com/item?id=50693315)
+4. [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) (bioengineer.org) - 13 points by [hackthemack](https://news.ycombinator.com/user?id=hackthemack), [0 comments](https://news.ycombinator.com/item?id=50693623)
+5. [Are atmospheric CO2 levels lowering our intelligence and making us anxious?](https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious) (researchgate.net) - 26 points by [simonebrunozzi](https://news.ycombinator.com/user?id=simonebrunozzi), [4 comments](https://news.ycombinator.com/item?id=50693326)
+6. [If you want failover to work well, use it often](https://bencane.com/posts/2026-11-25-failover-often/) (bencane.com) - 264 points by [madflojo](https://news.ycombinator.com/user?id=madflojo), [68 comments](https://news.ycombinator.com/item?id=50689816)
+7. [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) (joshuawolk.com) - 9 points by [nhatcher](https://news.ycombinator.com/user?id=nhatcher), [1 comments](https://news.ycombinator.com/item?id=50693649)
+8. [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html) (oak.ninja) - 9 points by [OakNinja](https://news.ycombinator.com/user?id=OakNinja), [0 comments](https://news.ycombinator.com/item?id=50693574)
+9. [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425) (arxiv.org) - 182 points by [hvp1621](https://news.ycombinator.com/user?id=hvp1621), [67 comments](https://news.ycombinator.com/item?id=50689903)
+10. [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) (expressvpn.com) - 175 points by [basilgohar](https://news.ycombinator.com/user?id=basilgohar), [85 comments](https://news.ycombinator.com/item?id=50690043)
 
 ## 2026-11-28
 
