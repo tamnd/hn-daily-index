@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | [Nov 24](#2026-11-24) | [Nov 23](#2026-11-23)
+Recent: [Nov 30](#2026-11-30) | [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26) | [Nov 25](#2026-11-25) | [Nov 24](#2026-11-24)
 
-### [2026](data/2026/) (331/333 days)
+### [2026](data/2026/) (332/334 days)
 
-[**November**](data/2026/11/) (29/29)
+[**November**](data/2026/11/) (30/30)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -26,6 +26,7 @@ Recent: [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | 
 | [**9**](#2026-11-09) | [**10**](#2026-11-10) | [**11**](#2026-11-11) | [**12**](#2026-11-12) | [**13**](#2026-11-13) | [**14**](#2026-11-14) | [**15**](#2026-11-15) |
 | [**16**](#2026-11-16) | [**17**](#2026-11-17) | [**18**](#2026-11-18) | [**19**](#2026-11-19) | [**20**](#2026-11-20) | [**21**](#2026-11-21) | [**22**](#2026-11-22) |
 | [**23**](#2026-11-23) | [**24**](#2026-11-24) | [**25**](#2026-11-25) | [**26**](#2026-11-26) | [**27**](#2026-11-27) | [**28**](#2026-11-28) | [**29**](#2026-11-29) |
+| [**30**](#2026-11-30) |  |  |  |  |  |  |
 
 [**October**](data/2026/10/) (29/31)
 
@@ -2185,6 +2186,21 @@ Recent: [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | 
 </details>
 
 ---
+
+## 2026-11-30
+
+*Monday*
+
+1. [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe) (cirg.org) - 157 points by [nwcs](https://news.ycombinator.com/user?id=nwcs), [85 comments](https://news.ycombinator.com/item?id=50707834)
+2. [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) (github.com) - 86 points by [Skrillor](https://news.ycombinator.com/user?id=Skrillor), [30 comments](https://news.ycombinator.com/item?id=50707904)
+3. [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) (crowdgpt.net) - 254 points by [Vxtzq](https://news.ycombinator.com/user?id=Vxtzq), [98 comments](https://news.ycombinator.com/item?id=50705136)
+4. [Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/) (micjm.com) - 35 points by [seizethecheese](https://news.ycombinator.com/user?id=seizethecheese), [23 comments](https://news.ycombinator.com/item?id=50707829)
+5. [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) (twitter.com) - 491 points by [aklein](https://news.ycombinator.com/user?id=aklein), [681 comments](https://news.ycombinator.com/item?id=50701252)
+6. [Best Buy will officially sell physical media in stores again](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) (mediaplaynews.com) - 27 points by [kartik147](https://news.ycombinator.com/user?id=kartik147), [8 comments](https://news.ycombinator.com/item?id=50707866)
+7. [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) (usb2shell.com) - 80 points by [matanyall](https://news.ycombinator.com/user?id=matanyall), [21 comments](https://news.ycombinator.com/item?id=50706614)
+8. [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) (github.com) - 767 points by [rreyes1979](https://news.ycombinator.com/user?id=rreyes1979), [383 comments](https://news.ycombinator.com/item?id=50698903)
+9. [ItaliaCiv](https://italiaciv.it/) (italiaciv.it) - 33 points by [simonebrunozzi](https://news.ycombinator.com/user?id=simonebrunozzi), [2 comments](https://news.ycombinator.com/item?id=50707363)
+10. [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) (weights-as-code.pages.dev) - 469 points by [umjunsik132](https://news.ycombinator.com/user?id=umjunsik132), [151 comments](https://news.ycombinator.com/item?id=50699217)
 
 ## 2026-11-29
 

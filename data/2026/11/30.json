@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50707834,
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+    "url": "https://cirg.org/statements/1/?dedupe",
+    "score": 157,
+    "by": "nwcs",
+    "descendants": 85,
+    "time": 1796079332
+  },
+  {
+    "rank": 2,
+    "id": 50707904,
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "score": 86,
+    "by": "Skrillor",
+    "descendants": 30,
+    "time": 1796079642
+  },
+  {
+    "rank": 3,
+    "id": 50705136,
+    "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "score": 254,
+    "by": "Vxtzq",
+    "descendants": 98,
+    "time": 1796068081
+  },
+  {
+    "rank": 4,
+    "id": 50707829,
+    "title": "Opus 5.5 is the most condescending model",
+    "url": "https://micjm.com/blog/opus-5.5-most-condescending/",
+    "score": 35,
+    "by": "seizethecheese",
+    "descendants": 23,
+    "time": 1796079287
+  },
+  {
+    "rank": 5,
+    "id": 50701252,
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "score": 491,
+    "by": "aklein",
+    "descendants": 681,
+    "time": 1796053296
+  },
+  {
+    "rank": 6,
+    "id": 50707866,
+    "title": "Best Buy will officially sell physical media in stores again",
+    "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+    "score": 27,
+    "by": "kartik147",
+    "descendants": 8,
+    "time": 1796079506
+  },
+  {
+    "rank": 7,
+    "id": 50706614,
+    "title": "Usb2shell: Root on Linux from a USB Plug-In",
+    "url": "https://usb2shell.com/",
+    "score": 80,
+    "by": "matanyall",
+    "descendants": 21,
+    "time": 1796073964
+  },
+  {
+    "rank": 8,
+    "id": 50698903,
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "score": 767,
+    "by": "rreyes1979",
+    "descendants": 383,
+    "time": 1796041487
+  },
+  {
+    "rank": 9,
+    "id": 50707363,
+    "title": "ItaliaCiv",
+    "url": "https://italiaciv.it/",
+    "score": 33,
+    "by": "simonebrunozzi",
+    "descendants": 2,
+    "time": 1796077128
+  },
+  {
+    "rank": 10,
+    "id": 50699217,
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev/",
+    "score": 469,
+    "by": "umjunsik132",
+    "descendants": 151,
+    "time": 1796043619
+  }
+]

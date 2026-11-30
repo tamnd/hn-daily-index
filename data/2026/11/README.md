@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in November 2026.
 
+- [2026-11-30 (Monday)](#2026-11-30)
 - [2026-11-29 (Sunday)](#2026-11-29)
 - [2026-11-28 (Saturday)](#2026-11-28)
 - [2026-11-27 (Friday)](#2026-11-27)
@@ -33,6 +34,21 @@ Top 10 Hacker News stories for each day in November 2026.
 - [2026-11-01 (Sunday)](#2026-11-01)
 
 ---
+
+## 2026-11-30
+
+*Monday*
+
+1. [Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe) (cirg.org) - 157 points by [nwcs](https://news.ycombinator.com/user?id=nwcs), [85 comments](https://news.ycombinator.com/item?id=50707834)
+2. [Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) (github.com) - 86 points by [Skrillor](https://news.ycombinator.com/user?id=Skrillor), [30 comments](https://news.ycombinator.com/item?id=50707904)
+3. [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) (crowdgpt.net) - 254 points by [Vxtzq](https://news.ycombinator.com/user?id=Vxtzq), [98 comments](https://news.ycombinator.com/item?id=50705136)
+4. [Opus 5.5 is the most condescending model](https://micjm.com/blog/opus-5.5-most-condescending/) (micjm.com) - 35 points by [seizethecheese](https://news.ycombinator.com/user?id=seizethecheese), [23 comments](https://news.ycombinator.com/item?id=50707829)
+5. [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) (twitter.com) - 491 points by [aklein](https://news.ycombinator.com/user?id=aklein), [681 comments](https://news.ycombinator.com/item?id=50701252)
+6. [Best Buy will officially sell physical media in stores again](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) (mediaplaynews.com) - 27 points by [kartik147](https://news.ycombinator.com/user?id=kartik147), [8 comments](https://news.ycombinator.com/item?id=50707866)
+7. [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) (usb2shell.com) - 80 points by [matanyall](https://news.ycombinator.com/user?id=matanyall), [21 comments](https://news.ycombinator.com/item?id=50706614)
+8. [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) (github.com) - 767 points by [rreyes1979](https://news.ycombinator.com/user?id=rreyes1979), [383 comments](https://news.ycombinator.com/item?id=50698903)
+9. [ItaliaCiv](https://italiaciv.it/) (italiaciv.it) - 33 points by [simonebrunozzi](https://news.ycombinator.com/user?id=simonebrunozzi), [2 comments](https://news.ycombinator.com/item?id=50707363)
+10. [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) (weights-as-code.pages.dev) - 469 points by [umjunsik132](https://news.ycombinator.com/user?id=umjunsik132), [151 comments](https://news.ycombinator.com/item?id=50699217)
 
 ## 2026-11-29
 
