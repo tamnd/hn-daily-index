@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50722317,
+    "title": "Warren Buffett has died",
+    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+    "score": 401,
+    "by": "United857",
+    "descendants": 152,
+    "time": 1796166252
+  },
+  {
+    "rank": 2,
+    "id": 50718402,
+    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "score": 824,
+    "by": "mtw14",
+    "descendants": 356,
+    "time": 1796147550
+  },
+  {
+    "rank": 3,
+    "id": 50698717,
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/",
+    "score": 317,
+    "by": "saisundar",
+    "descendants": 490,
+    "time": 1796039570
+  },
+  {
+    "rank": 4,
+    "id": 50720734,
+    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+    "score": 90,
+    "by": "gmays",
+    "descendants": 21,
+    "time": 1796157585
+  },
+  {
+    "rank": 5,
+    "id": 50719485,
+    "title": "ATProto's private data protocol is now in beta",
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "score": 188,
+    "by": "pfraze",
+    "descendants": 81,
+    "time": 1796152057
+  },
+  {
+    "rank": 6,
+    "id": 50717444,
+    "title": "Ty 1.0: Fast Python type checker and language server",
+    "url": "https://astral.sh/blog/ty-1.0",
+    "score": 388,
+    "by": "burntsushi",
+    "descendants": 96,
+    "time": 1796144120
+  },
+  {
+    "rank": 7,
+    "id": 50721160,
+    "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+    "url": "https://caveman.so/news/introducing-caveling-2-mini",
+    "score": 52,
+    "by": "cobychapple",
+    "descendants": 9,
+    "time": 1796160001
+  },
+  {
+    "rank": 8,
+    "id": 50720630,
+    "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+    "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+    "score": 58,
+    "by": "hasheddan",
+    "descendants": 12,
+    "time": 1796157045
+  },
+  {
+    "rank": 9,
+    "id": 50718594,
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+    "score": 22,
+    "by": "ivell",
+    "descendants": 5,
+    "time": 1796148355
+  },
+  {
+    "rank": 10,
+    "id": 50717614,
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "score": 169,
+    "by": "carlesonielfa",
+    "descendants": 42,
+    "time": 1796144787
+  }
+]
