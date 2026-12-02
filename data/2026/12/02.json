@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50736464,
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "score": 323,
+    "by": "cpach",
+    "descendants": 70,
+    "time": 1796246760
+  },
+  {
+    "rank": 2,
+    "id": 50730738,
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "score": 1490,
+    "by": "intunderflow",
+    "descendants": 837,
+    "time": 1796226747
+  },
+  {
+    "rank": 3,
+    "id": 50734452,
+    "title": "What to Make of the NSA Advisory",
+    "url": "https://words.filippo.io/nsa-advisory/",
+    "score": 446,
+    "by": "jvdheyden",
+    "descendants": 140,
+    "time": 1796239481
+  },
+  {
+    "rank": 4,
+    "id": 50732864,
+    "title": "The end of freelance web development",
+    "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+    "score": 292,
+    "by": "vishnugupta",
+    "descendants": 261,
+    "time": 1796234441
+  },
+  {
+    "rank": 5,
+    "id": 50735572,
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "score": 435,
+    "by": "jekude",
+    "descendants": 258,
+    "time": 1796243334
+  },
+  {
+    "rank": 6,
+    "id": 50719276,
+    "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+    "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+    "score": 87,
+    "by": "NaOH",
+    "descendants": 133,
+    "time": 1796151147
+  },
+  {
+    "rank": 7,
+    "id": 50733552,
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "score": 156,
+    "by": "gcmeplz",
+    "descendants": 80,
+    "time": 1796236715
+  },
+  {
+    "rank": 8,
+    "id": 50730556,
+    "title": "Nvidia partners with SpaceX to launch datacenters into space",
+    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "score": 262,
+    "by": "jonbaer",
+    "descendants": 767,
+    "time": 1796226111
+  },
+  {
+    "rank": 9,
+    "id": 50733215,
+    "title": "AI adoption is an org design problem",
+    "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+    "score": 106,
+    "by": "kevinmannix",
+    "descendants": 79,
+    "time": 1796235752
+  },
+  {
+    "rank": 10,
+    "id": 50733624,
+    "title": "Zig gets improved float parser/formatter",
+    "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+    "score": 147,
+    "by": "Retro_Dev",
+    "descendants": 33,
+    "time": 1796236941
+  }
+]

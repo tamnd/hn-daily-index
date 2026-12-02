@@ -2,9 +2,25 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-02 (Wednesday)](#2026-12-02)
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-02
+
+*Wednesday*
+
+1. [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) (lists.zx2c4.com) - 323 points by [cpach](https://news.ycombinator.com/user?id=cpach), [70 comments](https://news.ycombinator.com/item?id=50736464)
+2. [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) (nsa.gov) - 1.5k points by [intunderflow](https://news.ycombinator.com/user?id=intunderflow), [837 comments](https://news.ycombinator.com/item?id=50730738)
+3. [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) (words.filippo.io) - 446 points by [jvdheyden](https://news.ycombinator.com/user?id=jvdheyden), [140 comments](https://news.ycombinator.com/item?id=50734452)
+4. [The end of freelance web development](https://marcarea.com/weblog/2026/11/04/ai-and-me) (marcarea.com) - 292 points by [vishnugupta](https://news.ycombinator.com/user?id=vishnugupta), [261 comments](https://news.ycombinator.com/item?id=50732864)
+5. [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) (dwarkesh.com) - 435 points by [jekude](https://news.ycombinator.com/user?id=jekude), [258 comments](https://news.ycombinator.com/item?id=50735572)
+6. [The Michigan Left is a clever highway fix for cutting left-turn crashes](https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/) (jalopnik.com) - 87 points by [NaOH](https://news.ycombinator.com/user?id=NaOH), [133 comments](https://news.ycombinator.com/item?id=50719276)
+7. [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/) (8e9f.github.io) - 156 points by [gcmeplz](https://news.ycombinator.com/user?id=gcmeplz), [80 comments](https://news.ycombinator.com/item?id=50733552)
+8. [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) (nextplatform.com) - 262 points by [jonbaer](https://news.ycombinator.com/user?id=jonbaer), [767 comments](https://news.ycombinator.com/item?id=50730556)
+9. [AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem) (cottageindustry.ai) - 106 points by [kevinmannix](https://news.ycombinator.com/user?id=kevinmannix), [79 comments](https://news.ycombinator.com/item?id=50733215)
+10. [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793) (codeberg.org) - 147 points by [Retro_Dev](https://news.ycombinator.com/user?id=Retro_Dev), [33 comments](https://news.ycombinator.com/item?id=50733624)
 
 ## 2026-12-01
 
