@@ -13,15 +13,15 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 02](#2026-12-02) | [Dec 01](#2026-12-01) | [Nov 30](#2026-11-30) | [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27) | [Nov 26](#2026-11-26)
+Recent: [Dec 03](#2026-12-03) | [Dec 02](#2026-12-02) | [Dec 01](#2026-12-01) | [Nov 30](#2026-11-30) | [Nov 29](#2026-11-29) | [Nov 28](#2026-11-28) | [Nov 27](#2026-11-27)
 
-### [2026](data/2026/) (334/336 days)
+### [2026](data/2026/) (335/337 days)
 
-[**December**](data/2026/12/) (2/2)
+[**December**](data/2026/12/) (3/3)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|  | [**1**](#2026-12-01) | [**2**](#2026-12-02) |  |  |  |  |
+|  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2192,6 +2192,21 @@ Recent: [Dec 02](#2026-12-02) | [Dec 01](#2026-12-01) | [Nov 30](#2026-11-30) | 
 </details>
 
 ---
+
+## 2026-12-03
+
+*Thursday*
+
+1. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) (openeurollm.eu) - 750 points by [magru](https://news.ycombinator.com/user?id=magru), [183 comments](https://news.ycombinator.com/item?id=50749376)
+2. [macOS 27.3: New "Accessibility" Permission Warning Is Beyond Ridiculous](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/) (wojciechkulik.pl) - 139 points by [latexr](https://news.ycombinator.com/user?id=latexr), [77 comments](https://news.ycombinator.com/item?id=50752861)
+3. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) (nixos.org) - 316 points by [lostmsu](https://news.ycombinator.com/user?id=lostmsu), [136 comments](https://news.ycombinator.com/item?id=50751083)
+4. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) (axel-labs.com) - 131 points by [bobbitybobob](https://news.ycombinator.com/user?id=bobbitybobob), [28 comments](https://news.ycombinator.com/item?id=50751970)
+5. [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) (sebastianraschka.com) - 468 points by [ModelForge](https://news.ycombinator.com/user?id=ModelForge), [394 comments](https://news.ycombinator.com/item?id=50748168)
+6. [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) (superlogical.com) - 575 points by [kylebarron](https://news.ycombinator.com/user?id=kylebarron), [218 comments](https://news.ycombinator.com/item?id=50749139)
+7. [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) (tailscale.com) - 252 points by [tatersolid](https://news.ycombinator.com/user?id=tatersolid), [42 comments](https://news.ycombinator.com/item?id=50750276)
+8. [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) (github.com) - 354 points by [choult](https://news.ycombinator.com/user?id=choult), [115 comments](https://news.ycombinator.com/item?id=50748433)
+9. [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) (blog.cloudflare.com) - 727 points by [jupenur](https://news.ycombinator.com/user?id=jupenur), [399 comments](https://news.ycombinator.com/item?id=50744609)
+10. [How to hard-fork to save most funds in a quantum emergency (2024)](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901) (ethresear.ch) - 114 points by [olaird25](https://news.ycombinator.com/user?id=olaird25), [34 comments](https://news.ycombinator.com/item?id=50751763)
 
 ## 2026-12-02
 

@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50749376,
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
+    "score": 750,
+    "by": "magru",
+    "descendants": 183,
+    "time": 1796319171
+  },
+  {
+    "rank": 2,
+    "id": 50752861,
+    "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "score": 139,
+    "by": "latexr",
+    "descendants": 77,
+    "time": 1796334078
+  },
+  {
+    "rank": 3,
+    "id": 50751083,
+    "title": "NixOS 26.11",
+    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+    "score": 316,
+    "by": "lostmsu",
+    "descendants": 136,
+    "time": 1796325874
+  },
+  {
+    "rank": 4,
+    "id": 50751970,
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+    "score": 131,
+    "by": "bobbitybobob",
+    "descendants": 28,
+    "time": 1796329854
+  },
+  {
+    "rank": 5,
+    "id": 50748168,
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+    "score": 468,
+    "by": "ModelForge",
+    "descendants": 394,
+    "time": 1796314977
+  },
+  {
+    "rank": 6,
+    "id": 50749139,
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+    "score": 575,
+    "by": "kylebarron",
+    "descendants": 218,
+    "time": 1796318453
+  },
+  {
+    "rank": 7,
+    "id": 50750276,
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
+    "score": 252,
+    "by": "tatersolid",
+    "descendants": 42,
+    "time": 1796322542
+  },
+  {
+    "rank": 8,
+    "id": 50748433,
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
+    "score": 354,
+    "by": "choult",
+    "descendants": 115,
+    "time": 1796315864
+  },
+  {
+    "rank": 9,
+    "id": 50744609,
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "score": 727,
+    "by": "jupenur",
+    "descendants": 399,
+    "time": 1796300798
+  },
+  {
+    "rank": 10,
+    "id": 50751763,
+    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+    "score": 114,
+    "by": "olaird25",
+    "descendants": 34,
+    "time": 1796328919
+  }
+]
