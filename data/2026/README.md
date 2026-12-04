@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (3 days)
+- [December](12/) (4 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-04
+
+*Friday*
+
+1. [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) (an.dywa.ng) - 704 points by [cbeuw](https://news.ycombinator.com/user?id=cbeuw), [502 comments](https://news.ycombinator.com/item?id=50762585)
+2. [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) (spectrum.ieee.org) - 262 points by [speckx](https://news.ycombinator.com/user?id=speckx), [141 comments](https://news.ycombinator.com/item?id=50764475)
+3. [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) (blesswrong.com) - 311 points by [rachelshu](https://news.ycombinator.com/user?id=rachelshu), [221 comments](https://news.ycombinator.com/item?id=50764235)
+4. [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) (cleanyour.tv) - 368 points by [kls0e](https://news.ycombinator.com/user?id=kls0e), [139 comments](https://news.ycombinator.com/item?id=50762368)
+5. [Rare books destroyed in truck crash, upending Oakland man's future](https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/) (oaklandside.org) - 187 points by [gnabgib](https://news.ycombinator.com/user?id=gnabgib), [54 comments](https://news.ycombinator.com/item?id=50764364)
+6. [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) (blog.thunderbird.net) - 153 points by [abraham](https://news.ycombinator.com/user?id=abraham), [88 comments](https://news.ycombinator.com/item?id=50764602)
+7. [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) (anthropic.com) - 115 points by [georgehill](https://news.ycombinator.com/user?id=georgehill), [47 comments](https://news.ycombinator.com/item?id=50765700)
+8. [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) (sethmlarson.dev) - 39 points by [lumpa](https://news.ycombinator.com/user?id=lumpa), [23 comments](https://news.ycombinator.com/item?id=50767789)
+9. [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) (schneier.com) - 197 points by [arto](https://news.ycombinator.com/user?id=arto), [75 comments](https://news.ycombinator.com/item?id=50767100)
+10. [Open Source Volumetric Capture](https://ritmps.github.io/chumps/) (ritmps.github.io) - 105 points by [bongoherbert](https://news.ycombinator.com/user?id=bongoherbert), [0 comments](https://news.ycombinator.com/item?id=50764457)
 
 ## 2026-12-03
 
