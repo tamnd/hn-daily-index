@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50775641,
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "score": 821,
+    "by": "aghuang",
+    "descendants": 606,
+    "time": 1796491351
+  },
+  {
+    "rank": 2,
+    "id": 50778049,
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "url": "https://www.openbridge.no",
+    "score": 119,
+    "by": "starkparker",
+    "descendants": 15,
+    "time": 1796506311
+  },
+  {
+    "rank": 3,
+    "id": 50776787,
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "url": "https://dreamstation.systems/personal/dkimdebian.html",
+    "score": 143,
+    "by": "robinpie",
+    "descendants": 24,
+    "time": 1796497976
+  },
+  {
+    "rank": 4,
+    "id": 50772169,
+    "title": "Your Attention Costs $100k",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "score": 967,
+    "by": "tornikeo",
+    "descendants": 426,
+    "time": 1796467313
+  },
+  {
+    "rank": 5,
+    "id": 50777765,
+    "title": "Cryptography rumors are getting more specific",
+    "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+    "score": 66,
+    "by": "christophetd",
+    "descendants": 38,
+    "time": 1796504398
+  },
+  {
+    "rank": 6,
+    "id": 50777899,
+    "title": "I'm Archiving the GTK Bindings",
+    "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+    "score": 49,
+    "by": "ht_th",
+    "descendants": 28,
+    "time": 1796505297
+  },
+  {
+    "rank": 7,
+    "id": 50772977,
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "score": 518,
+    "by": "throw0101d",
+    "descendants": 263,
+    "time": 1796475067
+  },
+  {
+    "rank": 8,
+    "id": 50778105,
+    "title": "RSS Still Works",
+    "url": "https://toolbox.rss.here.now/",
+    "score": 183,
+    "by": "DeepLogin",
+    "descendants": 77,
+    "time": 1796506639
+  },
+  {
+    "rank": 9,
+    "id": 50774578,
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "score": 299,
+    "by": "doener",
+    "descendants": 112,
+    "time": 1796485116
+  },
+  {
+    "rank": 10,
+    "id": 50778103,
+    "title": "Royal Society Publishing Photography Competition Finalists 2026",
+    "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+    "score": 32,
+    "by": "gnabgib",
+    "descendants": 3,
+    "time": 1796506628
+  }
+]

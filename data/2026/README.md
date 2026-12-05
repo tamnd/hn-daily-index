@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (4 days)
+- [December](12/) (5 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-05
+
+*Saturday*
+
+1. [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) (anthropic.com) - 821 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [606 comments](https://news.ycombinator.com/item?id=50775641)
+2. [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no) (openbridge.no) - 119 points by [starkparker](https://news.ycombinator.com/user?id=starkparker), [15 comments](https://news.ycombinator.com/item?id=50778049)
+3. [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) (dreamstation.systems) - 143 points by [robinpie](https://news.ycombinator.com/user?id=robinpie), [24 comments](https://news.ycombinator.com/item?id=50776787)
+4. [Your Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) (tornikeo.com) - 967 points by [tornikeo](https://news.ycombinator.com/user?id=tornikeo), [426 comments](https://news.ycombinator.com/item?id=50772169)
+5. [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) (johndcook.com) - 66 points by [christophetd](https://news.ycombinator.com/user?id=christophetd), [38 comments](https://news.ycombinator.com/item?id=50777765)
+6. [I'm Archiving the GTK Bindings](https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601) (forum.crystal-lang.org) - 49 points by [ht_th](https://news.ycombinator.com/user?id=ht_th), [28 comments](https://news.ycombinator.com/item?id=50777899)
+7. [OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8) (github.com) - 518 points by [throw0101d](https://news.ycombinator.com/user?id=throw0101d), [263 comments](https://news.ycombinator.com/item?id=50772977)
+8. [RSS Still Works](https://toolbox.rss.here.now/) (toolbox.rss.here.now) - 183 points by [DeepLogin](https://news.ycombinator.com/user?id=DeepLogin), [77 comments](https://news.ycombinator.com/item?id=50778105)
+9. [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) (mistral.ai) - 299 points by [doener](https://news.ycombinator.com/user?id=doener), [112 comments](https://news.ycombinator.com/item?id=50774578)
+10. [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/) (royalsociety.org) - 32 points by [gnabgib](https://news.ycombinator.com/user?id=gnabgib), [3 comments](https://news.ycombinator.com/item?id=50778103)
 
 ## 2026-12-04
 
