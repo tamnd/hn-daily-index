@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-06 (Sunday)](#2026-12-06)
 - [2026-12-05 (Saturday)](#2026-12-05)
 - [2026-12-04 (Friday)](#2026-12-04)
 - [2026-12-03 (Thursday)](#2026-12-03)
@@ -9,6 +10,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-06
+
+*Sunday*
+
+1. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) (hy.tencent.ai) - 734 points by [iamjs](https://news.ycombinator.com/user?id=iamjs), [279 comments](https://news.ycombinator.com/item?id=50784883)
+2. [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) (raemond.com) - 61 points by [stingrae](https://news.ycombinator.com/user?id=stingrae), [6 comments](https://news.ycombinator.com/item?id=50788058)
+3. [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) (dogatekin.com) - 385 points by [thetrustworthy](https://news.ycombinator.com/user?id=thetrustworthy), [67 comments](https://news.ycombinator.com/item?id=50785014)
+4. [Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw) (github.com) - 44 points by [mateusz6768](https://news.ycombinator.com/user?id=mateusz6768), [3 comments](https://news.ycombinator.com/item?id=50788025)
+5. [Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2](https://ashutoshai.com/showcase/guides/local-family-medical-companion) (ashutoshai.com) - 43 points by [robrain](https://news.ycombinator.com/user?id=robrain), [12 comments](https://news.ycombinator.com/item?id=50787943)
+6. [I randomly started caring about coconut water](https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html) (natewooding.com) - 269 points by [mcbobgorge](https://news.ycombinator.com/user?id=mcbobgorge), [183 comments](https://news.ycombinator.com/item?id=50716851)
+7. [How fast can you break an elliptic curve?](https://ecdlp.live/) (ecdlp.live) - 204 points by [grittygrease](https://news.ycombinator.com/user?id=grittygrease), [62 comments](https://news.ycombinator.com/item?id=50785772)
+8. [Quantization Everywhere with Rotated Fourier Surrogate](https://arxiv.org/abs/2612.00568) (arxiv.org) - 47 points by [E-Reverance](https://news.ycombinator.com/user?id=E-Reverance), [1 comments](https://news.ycombinator.com/item?id=50736518)
+9. [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) (newrepublic.com) - 348 points by [cdrnsf](https://news.ycombinator.com/user?id=cdrnsf), [198 comments](https://news.ycombinator.com/item?id=50787332)
+10. [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) (gist.github.com) - 635 points by [supermatt](https://news.ycombinator.com/user?id=supermatt), [270 comments](https://news.ycombinator.com/item?id=50783703)
 
 ## 2026-12-05
 
