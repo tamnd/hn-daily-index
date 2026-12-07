@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50800677,
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "score": 313,
+    "by": "acossta",
+    "descendants": 61,
+    "time": 1796677586
+  },
+  {
+    "rank": 2,
+    "id": 50798828,
+    "title": "Thank You HN: Six Years of Mathematics",
+    "url": "",
+    "score": 554,
+    "by": "susam",
+    "descendants": 75,
+    "time": 1796669169
+  },
+  {
+    "rank": 3,
+    "id": 50800830,
+    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "score": 112,
+    "by": "talboren",
+    "descendants": 18,
+    "time": 1796678441
+  },
+  {
+    "rank": 4,
+    "id": 50799662,
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "score": 203,
+    "by": "handfuloflight",
+    "descendants": 73,
+    "time": 1796672994
+  },
+  {
+    "rank": 5,
+    "id": 50797510,
+    "title": "They are vibecoding in the field",
+    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "score": 401,
+    "by": "nathanfig",
+    "descendants": 248,
+    "time": 1796662854
+  },
+  {
+    "rank": 6,
+    "id": 50797973,
+    "title": "Ask HN: Is Learning a Waste of Time?",
+    "url": "",
+    "score": 243,
+    "by": "dylanhouli",
+    "descendants": 245,
+    "time": 1796665056
+  },
+  {
+    "rank": 7,
+    "id": 50797321,
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "score": 258,
+    "by": "NaOH",
+    "descendants": 158,
+    "time": 1796661874
+  },
+  {
+    "rank": 8,
+    "id": 50779738,
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "score": 81,
+    "by": "luu",
+    "descendants": 30,
+    "time": 1796518553
+  },
+  {
+    "rank": 9,
+    "id": 50796504,
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "",
+    "score": 116,
+    "by": "nonethewiser",
+    "descendants": 105,
+    "time": 1796657946
+  },
+  {
+    "rank": 10,
+    "id": 50793983,
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "score": 514,
+    "by": "gaybees",
+    "descendants": 140,
+    "time": 1796643317
+  }
+]

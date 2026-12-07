@@ -13,15 +13,16 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05) | [Dec 04](#2026-12-04) | [Dec 03](#2026-12-03) | [Dec 02](#2026-12-02) | [Dec 01](#2026-12-01) | [Nov 30](#2026-11-30)
+Recent: [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05) | [Dec 04](#2026-12-04) | [Dec 03](#2026-12-03) | [Dec 02](#2026-12-02) | [Dec 01](#2026-12-01)
 
-### [2026](data/2026/) (338/340 days)
+### [2026](data/2026/) (339/341 days)
 
-[**December**](data/2026/12/) (6/6)
+[**December**](data/2026/12/) (7/7)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
+| [**7**](#2026-12-07) |  |  |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2192,6 +2193,21 @@ Recent: [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05) | [Dec 04](#2026-12-04) | 
 </details>
 
 ---
+
+## 2026-12-07
+
+*Monday*
+
+1. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) (openwall.com) - 313 points by [acossta](https://news.ycombinator.com/user?id=acossta), [61 comments](https://news.ycombinator.com/item?id=50800677)
+2. [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) - 554 points by [susam](https://news.ycombinator.com/user?id=susam), [75 comments](https://news.ycombinator.com/item?id=50798828)
+3. [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) (orca.security) - 112 points by [talboren](https://news.ycombinator.com/user?id=talboren), [18 comments](https://news.ycombinator.com/item?id=50800830)
+4. [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) (cohere.com) - 203 points by [handfuloflight](https://news.ycombinator.com/user?id=handfuloflight), [73 comments](https://news.ycombinator.com/item?id=50799662)
+5. [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) (fig.blue) - 401 points by [nathanfig](https://news.ycombinator.com/user?id=nathanfig), [248 comments](https://news.ycombinator.com/item?id=50797510)
+6. [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973) - 243 points by [dylanhouli](https://news.ycombinator.com/user?id=dylanhouli), [245 comments](https://news.ycombinator.com/item?id=50797973)
+7. [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap) (vox.com) - 258 points by [NaOH](https://news.ycombinator.com/user?id=NaOH), [158 comments](https://news.ycombinator.com/item?id=50797321)
+8. [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d) (bsky.app) - 81 points by [luu](https://news.ycombinator.com/user?id=luu), [30 comments](https://news.ycombinator.com/item?id=50779738)
+9. [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) - 116 points by [nonethewiser](https://news.ycombinator.com/user?id=nonethewiser), [105 comments](https://news.ycombinator.com/item?id=50796504)
+10. [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) (teamviewer.com) - 514 points by [gaybees](https://news.ycombinator.com/user?id=gaybees), [140 comments](https://news.ycombinator.com/item?id=50793983)
 
 ## 2026-12-06
 
