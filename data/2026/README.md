@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (7 days)
+- [December](12/) (8 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-08
+
+*Tuesday*
+
+1. [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) (science.org) - 230 points by [maxall4](https://news.ycombinator.com/user?id=maxall4), [122 comments](https://news.ycombinator.com/item?id=50814491)
+2. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) (blog.google) - 773 points by [ollin](https://news.ycombinator.com/user?id=ollin), [383 comments](https://news.ycombinator.com/item?id=50810966)
+3. [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) (web.eecs.umich.edu) - 136 points by [tptacek](https://news.ycombinator.com/user?id=tptacek), [40 comments](https://news.ycombinator.com/item?id=50813672)
+4. [Vega](https://www.nianticspatial.com/blog/vega) (nianticspatial.com) - 245 points by [lnivlac](https://news.ycombinator.com/user?id=lnivlac), [54 comments](https://news.ycombinator.com/item?id=50813095)
+5. [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) (lesswrong.com) - 602 points by [encyclopedism](https://news.ycombinator.com/user?id=encyclopedism), [453 comments](https://news.ycombinator.com/item?id=50809071)
+6. [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) (openrouter.ai) - 269 points by [vinhnx](https://news.ycombinator.com/user?id=vinhnx), [107 comments](https://news.ycombinator.com/item?id=50810899)
+7. [The New Autodidacts](https://yalereview.org/article/charlie-tyson-new-autodidacts) (yalereview.org) - 88 points by [samclemens](https://news.ycombinator.com/user?id=samclemens), [49 comments](https://news.ycombinator.com/item?id=50804628)
+8. [Why did big pharmaceutical companies abandon antibiotics?](https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies) (construction-physics.com) - 67 points by [Brajeshwar](https://news.ycombinator.com/user?id=Brajeshwar), [52 comments](https://news.ycombinator.com/item?id=50773150)
+9. [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) (experimental-history.com) - 173 points by [rafaelc](https://news.ycombinator.com/user?id=rafaelc), [58 comments](https://news.ycombinator.com/item?id=50810573)
+10. [What are OnlyFans creators really selling?](https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling) (theguardian.com) - 45 points by [the-needful](https://news.ycombinator.com/user?id=the-needful), [76 comments](https://news.ycombinator.com/item?id=50814242)
 
 ## 2026-12-07
 

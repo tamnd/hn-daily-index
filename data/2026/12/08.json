@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50814491,
+    "title": "After the Lead Detonation in Iowa",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "score": 230,
+    "by": "maxall4",
+    "descendants": 122,
+    "time": 1796763512
+  },
+  {
+    "rank": 2,
+    "id": 50810966,
+    "title": "Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "score": 773,
+    "by": "ollin",
+    "descendants": 383,
+    "time": 1796749435
+  },
+  {
+    "rank": 3,
+    "id": 50813672,
+    "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "score": 136,
+    "by": "tptacek",
+    "descendants": 40,
+    "time": 1796759850
+  },
+  {
+    "rank": 4,
+    "id": 50813095,
+    "title": "Vega",
+    "url": "https://www.nianticspatial.com/blog/vega",
+    "score": 245,
+    "by": "lnivlac",
+    "descendants": 54,
+    "time": 1796757550
+  },
+  {
+    "rank": 5,
+    "id": 50809071,
+    "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "score": 602,
+    "by": "encyclopedism",
+    "descendants": 453,
+    "time": 1796741333
+  },
+  {
+    "rank": 6,
+    "id": 50810899,
+    "title": "State of AI, 2026",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "score": 269,
+    "by": "vinhnx",
+    "descendants": 107,
+    "time": 1796749216
+  },
+  {
+    "rank": 7,
+    "id": 50804628,
+    "title": "The New Autodidacts",
+    "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+    "score": 88,
+    "by": "samclemens",
+    "descendants": 49,
+    "time": 1796707990
+  },
+  {
+    "rank": 8,
+    "id": 50773150,
+    "title": "Why did big pharmaceutical companies abandon antibiotics?",
+    "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+    "score": 67,
+    "by": "Brajeshwar",
+    "descendants": 52,
+    "time": 1796476258
+  },
+  {
+    "rank": 9,
+    "id": 50810573,
+    "title": "Life has seven secrets but I can only remember one at a time",
+    "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+    "score": 173,
+    "by": "rafaelc",
+    "descendants": 58,
+    "time": 1796747772
+  },
+  {
+    "rank": 10,
+    "id": 50814242,
+    "title": "What are OnlyFans creators really selling?",
+    "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+    "score": 45,
+    "by": "the-needful",
+    "descendants": 76,
+    "time": 1796762335
+  }
+]
