@@ -13,16 +13,16 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 08](#2026-12-08) | [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05) | [Dec 04](#2026-12-04) | [Dec 03](#2026-12-03) | [Dec 02](#2026-12-02)
+Recent: [Dec 09](#2026-12-09) | [Dec 08](#2026-12-08) | [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05) | [Dec 04](#2026-12-04) | [Dec 03](#2026-12-03)
 
-### [2026](data/2026/) (340/342 days)
+### [2026](data/2026/) (341/343 days)
 
-[**December**](data/2026/12/) (8/8)
+[**December**](data/2026/12/) (9/9)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
-| [**7**](#2026-12-07) | [**8**](#2026-12-08) |  |  |  |  |  |
+| [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2193,6 +2193,21 @@ Recent: [Dec 08](#2026-12-08) | [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06) | 
 </details>
 
 ---
+
+## 2026-12-09
+
+*Wednesday*
+
+1. [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) (oaklandside.org) - 220 points by [ceejayoz](https://news.ycombinator.com/user?id=ceejayoz), [110 comments](https://news.ycombinator.com/item?id=50828982)
+2. [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) (soghoian.net) - 629 points by [charlieok](https://news.ycombinator.com/user?id=charlieok), [205 comments](https://news.ycombinator.com/item?id=50826306)
+3. [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) (olo-desktop.com) - 134 points by [akka47](https://news.ycombinator.com/user?id=akka47), [87 comments](https://news.ycombinator.com/item?id=50829167)
+4. [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) (openai.com) - 119 points by [tedsanders](https://news.ycombinator.com/user?id=tedsanders), [152 comments](https://news.ycombinator.com/item?id=50828791)
+5. [HashiCorp has identified unauthorized access to HCP Terraform](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844) (discuss.hashicorp.com) - 367 points by [jbrunclik](https://news.ycombinator.com/user?id=jbrunclik), [126 comments](https://news.ycombinator.com/item?id=50825254)
+6. [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) (weightspacelabs.ai) - 460 points by [goatley](https://news.ycombinator.com/user?id=goatley), [156 comments](https://news.ycombinator.com/item?id=50823377)
+7. [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) (zed.dev) - 113 points by [vquemener](https://news.ycombinator.com/user?id=vquemener), [22 comments](https://news.ycombinator.com/item?id=50827147)
+8. [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) (theregister.com) - 320 points by [gsky](https://news.ycombinator.com/user?id=gsky), [99 comments](https://news.ycombinator.com/item?id=50827884)
+9. [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) (radar.cloudflare.com) - 34 points by [testemailfordg2](https://news.ycombinator.com/user?id=testemailfordg2), [9 comments](https://news.ycombinator.com/item?id=50828804)
+10. [Proofs for Free](https://elm-lang.org/news/proofs-for-free) (elm-lang.org) - 146 points by [benrutter](https://news.ycombinator.com/user?id=benrutter), [42 comments](https://news.ycombinator.com/item?id=50826406)
 
 ## 2026-12-08
 

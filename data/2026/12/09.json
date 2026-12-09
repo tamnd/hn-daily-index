@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50828982,
+    "title": "After Oakland installed classroom air purifiers, kids missed less school",
+    "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+    "score": 220,
+    "by": "ceejayoz",
+    "descendants": 110,
+    "time": 1796851005
+  },
+  {
+    "rank": 2,
+    "id": 50826306,
+    "title": "The internet needs new locks. Don't let NSA pick them",
+    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+    "score": 629,
+    "by": "charlieok",
+    "descendants": 205,
+    "time": 1796840207
+  },
+  {
+    "rank": 3,
+    "id": 50829167,
+    "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+    "url": "https://olo-desktop.com/",
+    "score": 134,
+    "by": "akka47",
+    "descendants": 87,
+    "time": 1796851784
+  },
+  {
+    "rank": 4,
+    "id": 50828791,
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+    "score": 119,
+    "by": "tedsanders",
+    "descendants": 152,
+    "time": 1796850142
+  },
+  {
+    "rank": 5,
+    "id": 50825254,
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+    "score": 367,
+    "by": "jbrunclik",
+    "descendants": 126,
+    "time": 1796835707
+  },
+  {
+    "rank": 6,
+    "id": 50823377,
+    "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "score": 460,
+    "by": "goatley",
+    "descendants": 156,
+    "time": 1796828398
+  },
+  {
+    "rank": 7,
+    "id": 50827147,
+    "title": "GPUI Has Its Own Repository",
+    "url": "https://zed.dev/blog/gpui-own-repository",
+    "score": 113,
+    "by": "vquemener",
+    "descendants": 22,
+    "time": 1796843135
+  },
+  {
+    "rank": 8,
+    "id": 50827884,
+    "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+    "score": 320,
+    "by": "gsky",
+    "descendants": 99,
+    "time": 1796846107
+  },
+  {
+    "rank": 9,
+    "id": 50828804,
+    "title": ".NET Framework flaw lets unauthenticated attackers run code",
+    "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+    "score": 34,
+    "by": "testemailfordg2",
+    "descendants": 9,
+    "time": 1796850184
+  },
+  {
+    "rank": 10,
+    "id": 50826406,
+    "title": "Proofs for Free",
+    "url": "https://elm-lang.org/news/proofs-for-free",
+    "score": 146,
+    "by": "benrutter",
+    "descendants": 42,
+    "time": 1796840571
+  }
+]
