@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50843712,
+    "title": "GitLab pushes a prompt injection to every instance",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "score": 324,
+    "by": "gwehrli",
+    "descendants": 185,
+    "time": 1796933586
+  },
+  {
+    "rank": 2,
+    "id": 50841026,
+    "title": "Gemini Transcribe 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "score": 383,
+    "by": "acossta",
+    "descendants": 218,
+    "time": 1796923054
+  },
+  {
+    "rank": 3,
+    "id": 50844197,
+    "title": "Bring back netbooks please",
+    "url": "https://jetgirl.art/bring-back-netbooks-please/",
+    "score": 108,
+    "by": "speckx",
+    "descendants": 113,
+    "time": 1796935723
+  },
+  {
+    "rank": 4,
+    "id": 50843521,
+    "title": "Attention really is all you need",
+    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+    "score": 251,
+    "by": "nick007",
+    "descendants": 107,
+    "time": 1796932907
+  },
+  {
+    "rank": 5,
+    "id": 50823234,
+    "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+    "url": "https://thanosapollo.org/posts/romacs-intro/",
+    "score": 36,
+    "by": "gjvc",
+    "descendants": 6,
+    "time": 1796827734
+  },
+  {
+    "rank": 6,
+    "id": 50843876,
+    "title": "Visualizing code helps a lot",
+    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+    "score": 111,
+    "by": "robimoller",
+    "descendants": 51,
+    "time": 1796934297
+  },
+  {
+    "rank": 7,
+    "id": 50842081,
+    "title": "Evangelion UI",
+    "url": "https://www.ff.bio/ui/evangelion",
+    "score": 174,
+    "by": "frownyface",
+    "descendants": 36,
+    "time": 1796927333
+  },
+  {
+    "rank": 8,
+    "id": 50843120,
+    "title": "Grafana introduces open-weight models for Observability",
+    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+    "score": 132,
+    "by": "shorez",
+    "descendants": 9,
+    "time": 1796931457
+  },
+  {
+    "rank": 9,
+    "id": 50837516,
+    "title": "Qwen-SVG",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "score": 616,
+    "by": "theanonymousone",
+    "descendants": 87,
+    "time": 1796907021
+  },
+  {
+    "rank": 10,
+    "id": 50843623,
+    "title": "MyTcl Is a Tcl/Tk IDE",
+    "url": "https://wiki.tcl-lang.org/page/MyTcl+2",
+    "score": 78,
+    "by": "blacksqr",
+    "descendants": 19,
+    "time": 1796933195
+  }
+]

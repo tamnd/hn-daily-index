@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-10 (Thursday)](#2026-12-10)
 - [2026-12-09 (Wednesday)](#2026-12-09)
 - [2026-12-08 (Tuesday)](#2026-12-08)
 - [2026-12-07 (Monday)](#2026-12-07)
@@ -13,6 +14,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-10
+
+*Thursday*
+
+1. [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) (blog.dera.page) - 324 points by [gwehrli](https://news.ycombinator.com/user?id=gwehrli), [185 comments](https://news.ycombinator.com/item?id=50843712)
+2. [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) (blog.google) - 383 points by [acossta](https://news.ycombinator.com/user?id=acossta), [218 comments](https://news.ycombinator.com/item?id=50841026)
+3. [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) (jetgirl.art) - 108 points by [speckx](https://news.ycombinator.com/user?id=speckx), [113 comments](https://news.ycombinator.com/item?id=50844197)
+4. [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) (nickalexander.org) - 251 points by [nick007](https://news.ycombinator.com/user?id=nick007), [107 comments](https://news.ycombinator.com/item?id=50843521)
+5. [Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded](https://thanosapollo.org/posts/romacs-intro/) (thanosapollo.org) - 36 points by [gjvc](https://news.ycombinator.com/user?id=gjvc), [6 comments](https://news.ycombinator.com/item?id=50823234)
+6. [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot) (robimoller.com) - 111 points by [robimoller](https://news.ycombinator.com/user?id=robimoller), [51 comments](https://news.ycombinator.com/item?id=50843876)
+7. [Evangelion UI](https://www.ff.bio/ui/evangelion) (ff.bio) - 174 points by [frownyface](https://news.ycombinator.com/user?id=frownyface), [36 comments](https://news.ycombinator.com/item?id=50842081)
+8. [Grafana introduces open-weight models for Observability](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/) (grafana.com) - 132 points by [shorez](https://news.ycombinator.com/user?id=shorez), [9 comments](https://news.ycombinator.com/item?id=50843120)
+9. [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) (github.com) - 616 points by [theanonymousone](https://news.ycombinator.com/user?id=theanonymousone), [87 comments](https://news.ycombinator.com/item?id=50837516)
+10. [MyTcl Is a Tcl/Tk IDE](https://wiki.tcl-lang.org/page/MyTcl+2) (wiki.tcl-lang.org) - 78 points by [blacksqr](https://news.ycombinator.com/user?id=blacksqr), [19 comments](https://news.ycombinator.com/item?id=50843623)
 
 ## 2026-12-09
 
