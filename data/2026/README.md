@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (10 days)
+- [December](12/) (11 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-11
+
+*Friday*
+
+1. [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) (openai.com) - 979 points by [sfkgtbor](https://news.ycombinator.com/user?id=sfkgtbor), [551 comments](https://news.ycombinator.com/item?id=50857431)
+2. [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) (portablemarkdown.com) - 113 points by [tilt](https://news.ycombinator.com/user?id=tilt), [53 comments](https://news.ycombinator.com/item?id=50859578)
+3. [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) (github.com) - 38 points by [rowbin](https://news.ycombinator.com/user?id=rowbin), [3 comments](https://news.ycombinator.com/item?id=50860580)
+4. [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) (simedw.com) - 45 points by [simedw](https://news.ycombinator.com/user?id=simedw), [10 comments](https://news.ycombinator.com/item?id=50838363)
+5. [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) (jank-lang.org) - 249 points by [sourdecor](https://news.ycombinator.com/user?id=sourdecor), [51 comments](https://news.ycombinator.com/item?id=50857365)
+6. [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) (posthog.com) - 34 points by [amacneil](https://news.ycombinator.com/user?id=amacneil), [16 comments](https://news.ycombinator.com/item?id=50860362)
+7. [OpenFace – A permanent archive for open-source AI models](https://openface.co/) (openface.co) - 847 points by [RachelF](https://news.ycombinator.com/user?id=RachelF), [171 comments](https://news.ycombinator.com/item?id=50850418)
+8. [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) (moreisdifferent.blog) - 43 points by [RachelF](https://news.ycombinator.com/user?id=RachelF), [4 comments](https://news.ycombinator.com/item?id=50859662)
+9. [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (artificialanalysis.ai) - 156 points by [waximabbax](https://news.ycombinator.com/user?id=waximabbax), [57 comments](https://news.ycombinator.com/item?id=50859326)
+10. [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) (blog.projectnightcrawler.dev) - 448 points by [g-b-r](https://news.ycombinator.com/user?id=g-b-r), [227 comments](https://news.ycombinator.com/item?id=50856761)
 
 ## 2026-12-10
 

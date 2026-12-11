@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50857431,
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "score": 979,
+    "by": "sfkgtbor",
+    "descendants": 551,
+    "time": 1797015468
+  },
+  {
+    "rank": 2,
+    "id": 50859578,
+    "title": "Portable Markdown \u2013 A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "score": 113,
+    "by": "tilt",
+    "descendants": 53,
+    "time": 1797024776
+  },
+  {
+    "rank": 3,
+    "id": 50860580,
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+    "score": 38,
+    "by": "rowbin",
+    "descendants": 3,
+    "time": 1797030641
+  },
+  {
+    "rank": 4,
+    "id": 50838363,
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "score": 45,
+    "by": "simedw",
+    "descendants": 10,
+    "time": 1796911473
+  },
+  {
+    "rank": 5,
+    "id": 50857365,
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+    "score": 249,
+    "by": "sourdecor",
+    "descendants": 51,
+    "time": 1797015220
+  },
+  {
+    "rank": 6,
+    "id": 50860362,
+    "title": "PostHog got attacked and what we're doing about it",
+    "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+    "score": 34,
+    "by": "amacneil",
+    "descendants": 16,
+    "time": 1797029160
+  },
+  {
+    "rank": 7,
+    "id": 50850418,
+    "title": "OpenFace \u2013 A permanent archive for open-source AI models",
+    "url": "https://openface.co/",
+    "score": 847,
+    "by": "RachelF",
+    "descendants": 171,
+    "time": 1796979421
+  },
+  {
+    "rank": 8,
+    "id": 50859662,
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "score": 43,
+    "by": "RachelF",
+    "descendants": 4,
+    "time": 1797025253
+  },
+  {
+    "rank": 9,
+    "id": 50859326,
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "score": 156,
+    "by": "waximabbax",
+    "descendants": 57,
+    "time": 1797023571
+  },
+  {
+    "rank": 10,
+    "id": 50856761,
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+    "score": 448,
+    "by": "g-b-r",
+    "descendants": 227,
+    "time": 1797012585
+  }
+]
