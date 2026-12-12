@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (11 days)
+- [December](12/) (12 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-12
+
+*Saturday*
+
+1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) (science.caseyhandmer.com) - 192 points by [momentmaker](https://news.ycombinator.com/user?id=momentmaker), [90 comments](https://news.ycombinator.com/item?id=50870018)
+2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (github.com) - 453 points by [asdfologist](https://news.ycombinator.com/user?id=asdfologist), [442 comments](https://news.ycombinator.com/item?id=50867875)
+3. [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) (math.mit.edu) - 35 points by [pelican0](https://news.ycombinator.com/user?id=pelican0), [1 comments](https://news.ycombinator.com/item?id=50870672)
+4. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) (tunbury.org) - 60 points by [UncleOxidant](https://news.ycombinator.com/user?id=UncleOxidant), [0 comments](https://news.ycombinator.com/item?id=50869674)
+5. [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date) (economist.com) - 13 points by [andsoitis](https://news.ycombinator.com/user?id=andsoitis), [3 comments](https://news.ycombinator.com/item?id=50870982)
+6. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) (github.com) - 246 points by [coconutrandom](https://news.ycombinator.com/user?id=coconutrandom), [53 comments](https://news.ycombinator.com/item?id=50867196)
+7. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) (openwall.com) - 257 points by [throwaway887228](https://news.ycombinator.com/user?id=throwaway887228), [64 comments](https://news.ycombinator.com/item?id=50867581)
+8. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o) (bbc.co.uk) - 126 points by [ninjascotsman](https://news.ycombinator.com/user?id=ninjascotsman), [31 comments](https://news.ycombinator.com/item?id=50861722)
+9. [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/) (denizcemonduygu.com) - 54 points by [sebg](https://news.ycombinator.com/user?id=sebg), [7 comments](https://news.ycombinator.com/item?id=50842627)
+10. [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) (home-assistant.io) - 131 points by [coryalthoff](https://news.ycombinator.com/user?id=coryalthoff), [117 comments](https://news.ycombinator.com/item?id=50867211)
 
 ## 2026-12-11
 

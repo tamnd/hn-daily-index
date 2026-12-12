@@ -13,16 +13,16 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10) | [Dec 09](#2026-12-09) | [Dec 08](#2026-12-08) | [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06) | [Dec 05](#2026-12-05)
+Recent: [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10) | [Dec 09](#2026-12-09) | [Dec 08](#2026-12-08) | [Dec 07](#2026-12-07) | [Dec 06](#2026-12-06)
 
-### [2026](data/2026/) (343/345 days)
+### [2026](data/2026/) (344/346 days)
 
-[**December**](data/2026/12/) (11/11)
+[**December**](data/2026/12/) (12/12)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
-| [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) |  |  |
+| [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2193,6 +2193,21 @@ Recent: [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10) | [Dec 09](#2026-12-09) | 
 </details>
 
 ---
+
+## 2026-12-12
+
+*Saturday*
+
+1. [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) (science.caseyhandmer.com) - 192 points by [momentmaker](https://news.ycombinator.com/user?id=momentmaker), [90 comments](https://news.ycombinator.com/item?id=50870018)
+2. [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (github.com) - 453 points by [asdfologist](https://news.ycombinator.com/user?id=asdfologist), [442 comments](https://news.ycombinator.com/item?id=50867875)
+3. [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) (math.mit.edu) - 35 points by [pelican0](https://news.ycombinator.com/user?id=pelican0), [1 comments](https://news.ycombinator.com/item?id=50870672)
+4. [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) (tunbury.org) - 60 points by [UncleOxidant](https://news.ycombinator.com/user?id=UncleOxidant), [0 comments](https://news.ycombinator.com/item?id=50869674)
+5. [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date) (economist.com) - 13 points by [andsoitis](https://news.ycombinator.com/user?id=andsoitis), [3 comments](https://news.ycombinator.com/item?id=50870982)
+6. [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) (github.com) - 246 points by [coconutrandom](https://news.ycombinator.com/user?id=coconutrandom), [53 comments](https://news.ycombinator.com/item?id=50867196)
+7. [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) (openwall.com) - 257 points by [throwaway887228](https://news.ycombinator.com/user?id=throwaway887228), [64 comments](https://news.ycombinator.com/item?id=50867581)
+8. [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o) (bbc.co.uk) - 126 points by [ninjascotsman](https://news.ycombinator.com/user?id=ninjascotsman), [31 comments](https://news.ycombinator.com/item?id=50861722)
+9. [A Brain Tumor Patient's Journey](https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/) (denizcemonduygu.com) - 54 points by [sebg](https://news.ycombinator.com/user?id=sebg), [7 comments](https://news.ycombinator.com/item?id=50842627)
+10. [Critical security update in Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) (home-assistant.io) - 131 points by [coryalthoff](https://news.ycombinator.com/user?id=coryalthoff), [117 comments](https://news.ycombinator.com/item?id=50867211)
 
 ## 2026-12-11
 
