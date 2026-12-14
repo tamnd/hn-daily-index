@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-14 (Monday)](#2026-12-14)
 - [2026-12-13 (Sunday)](#2026-12-13)
 - [2026-12-12 (Saturday)](#2026-12-12)
 - [2026-12-11 (Friday)](#2026-12-11)
@@ -17,6 +18,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-14
+
+*Monday*
+
+1. [Skydive](https://openai.com/index/meet-skydive/) (openai.com) - 913 points by [amima](https://news.ycombinator.com/user?id=amima), [861 comments](https://news.ycombinator.com/item?id=50895017)
+2. [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) (api-docs.deepseek.com) - 1.8k points by [dares2573](https://news.ycombinator.com/user?id=dares2573), [779 comments](https://news.ycombinator.com/item?id=50889013)
+3. [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) (rfd.shared.oxide.computer) - 112 points by [steveklabnik](https://news.ycombinator.com/user?id=steveklabnik), [33 comments](https://news.ycombinator.com/item?id=50895419)
+4. [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor) (github.com) - 132 points by [daRealDodo](https://news.ycombinator.com/user?id=daRealDodo), [47 comments](https://news.ycombinator.com/item?id=50896804)
+5. [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/) (presse.economie.gouv.fr) - 80 points by [LelouBil](https://news.ycombinator.com/user?id=LelouBil), [12 comments](https://news.ycombinator.com/item?id=50897197)
+6. [No home](https://ethanmarcotte.com/wrote/no-home/) (ethanmarcotte.com) - 272 points by [mikhael](https://news.ycombinator.com/user?id=mikhael), [103 comments](https://news.ycombinator.com/item?id=50894248)
+7. [Gemini Agent](https://gemini.google/overview/agent/) (gemini.google) - 366 points by [asdfologist](https://news.ycombinator.com/user?id=asdfologist), [198 comments](https://news.ycombinator.com/item?id=50893169)
+8. [Why the Vulnerability Flood Is 40 Years of Willful Technical Debt](https://ieeexplore.ieee.org/document/11839121) (ieeexplore.ieee.org) - 21 points by [Tomte](https://news.ycombinator.com/user?id=Tomte), [2 comments](https://news.ycombinator.com/item?id=50866993)
+9. [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/) (nee.lv) - 233 points by [ohy](https://news.ycombinator.com/user?id=ohy), [98 comments](https://news.ycombinator.com/item?id=50893962)
+10. [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/) (lighthousereports.com) - 195 points by [bhrlady](https://news.ycombinator.com/user?id=bhrlady), [21 comments](https://news.ycombinator.com/item?id=50893491)
 
 ## 2026-12-13
 
