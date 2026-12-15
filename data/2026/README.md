@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (14 days)
+- [December](12/) (15 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-15
+
+*Tuesday*
+
+1. [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) (github.com) - 1.6k points by [edent](https://news.ycombinator.com/user?id=edent), [823 comments](https://news.ycombinator.com/item?id=50906571)
+2. [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) (health100.com) - 243 points by [sklargh](https://news.ycombinator.com/user?id=sklargh), [79 comments](https://news.ycombinator.com/item?id=50910525)
+3. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) (blog.comma.ai) - 491 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [180 comments](https://news.ycombinator.com/item?id=50909348)
+4. [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) (blog.google) - 84 points by [ravenical](https://news.ycombinator.com/user?id=ravenical), [34 comments](https://news.ycombinator.com/item?id=50911482)
+5. [Show HN: Dedalus Machines – Putting the E back in EC2](https://news.ycombinator.com/item?id=50905886) - 76 points by [windsor](https://news.ycombinator.com/user?id=windsor), [32 comments](https://news.ycombinator.com/item?id=50905886)
+6. [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) - 538 points by [akapadia4](https://news.ycombinator.com/user?id=akapadia4), [395 comments](https://news.ycombinator.com/item?id=50906074)
+7. [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) (github.com) - 133 points by [rfgplk](https://news.ycombinator.com/user?id=rfgplk), [32 comments](https://news.ycombinator.com/item?id=50907779)
+8. [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) (go.dev) - 292 points by [technics256](https://news.ycombinator.com/user?id=technics256), [96 comments](https://news.ycombinator.com/item?id=50905666)
+9. [The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB](https://jo3-l.dev/posts/chonky-sdk/) (jo3-l.dev) - 153 points by [jo3_l](https://news.ycombinator.com/user?id=jo3_l), [94 comments](https://news.ycombinator.com/item?id=50906767)
+10. [Historic England's Vanishing Archive](https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html) (sarsen.org) - 30 points by [e5jh](https://news.ycombinator.com/user?id=e5jh), [0 comments](https://news.ycombinator.com/item?id=50870960)
 
 ## 2026-12-14
 

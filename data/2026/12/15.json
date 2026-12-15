@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50906571,
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "score": 1645,
+    "by": "edent",
+    "descendants": 823,
+    "time": 1797350612
+  },
+  {
+    "rank": 2,
+    "id": 50910525,
+    "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "score": 243,
+    "by": "sklargh",
+    "descendants": 79,
+    "time": 1797367724
+  },
+  {
+    "rank": 3,
+    "id": 50909348,
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "score": 491,
+    "by": "aghuang",
+    "descendants": 180,
+    "time": 1797362076
+  },
+  {
+    "rank": 4,
+    "id": 50911482,
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "score": 84,
+    "by": "ravenical",
+    "descendants": 34,
+    "time": 1797372440
+  },
+  {
+    "rank": 5,
+    "id": 50905886,
+    "title": "Show HN: Dedalus Machines \u2013 Putting the E back in EC2",
+    "url": "",
+    "score": 76,
+    "by": "windsor",
+    "descendants": 32,
+    "time": 1797347439
+  },
+  {
+    "rank": 6,
+    "id": 50906074,
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "",
+    "score": 538,
+    "by": "akapadia4",
+    "descendants": 395,
+    "time": 1797348374
+  },
+  {
+    "rank": 7,
+    "id": 50907779,
+    "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+    "url": "https://github.com/rfgplk/fibmalloc",
+    "score": 133,
+    "by": "rfgplk",
+    "descendants": 32,
+    "time": 1797355583
+  },
+  {
+    "rank": 8,
+    "id": 50905666,
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "score": 292,
+    "by": "technics256",
+    "descendants": 96,
+    "time": 1797346427
+  },
+  {
+    "rank": 9,
+    "id": 50906767,
+    "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+    "url": "https://jo3-l.dev/posts/chonky-sdk/",
+    "score": 153,
+    "by": "jo3_l",
+    "descendants": 94,
+    "time": 1797351564
+  },
+  {
+    "rank": 10,
+    "id": 50870960,
+    "title": "Historic England's Vanishing Archive",
+    "url": "https://www.sarsen.org/2026/09/historic-englands-photos-didnt-vanish.html",
+    "score": 30,
+    "by": "e5jh",
+    "descendants": 0,
+    "time": 1797117739
+  }
+]
