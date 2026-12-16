@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50924202,
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl/",
+    "score": 2044,
+    "by": "jarboot",
+    "descendants": 467,
+    "time": 1797447520
+  },
+  {
+    "rank": 2,
+    "id": 50925154,
+    "title": "Own Your Phone Initiative",
+    "url": "https://www.ownyourphone.org/",
+    "score": 560,
+    "by": "todsacerdoti",
+    "descendants": 183,
+    "time": 1797451105
+  },
+  {
+    "rank": 3,
+    "id": 50925298,
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "score": 202,
+    "by": "acossta",
+    "descendants": 82,
+    "time": 1797451645
+  },
+  {
+    "rank": 4,
+    "id": 50927814,
+    "title": "I don't want your goddamn Claude output",
+    "url": "",
+    "score": 123,
+    "by": "pupppet",
+    "descendants": 26,
+    "time": 1797463720
+  },
+  {
+    "rank": 5,
+    "id": 50924548,
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "score": 291,
+    "by": "MrFinch",
+    "descendants": 80,
+    "time": 1797448780
+  },
+  {
+    "rank": 6,
+    "id": 50923985,
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+    "score": 225,
+    "by": "wondersky",
+    "descendants": 64,
+    "time": 1797446747
+  },
+  {
+    "rank": 7,
+    "id": 50925121,
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php",
+    "score": 41,
+    "by": "xd",
+    "descendants": 17,
+    "time": 1797450961
+  },
+  {
+    "rank": 8,
+    "id": 50925118,
+    "title": "Xorg-Server 26.1.0",
+    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "score": 123,
+    "by": "marmight",
+    "descendants": 37,
+    "time": 1797450958
+  },
+  {
+    "rank": 9,
+    "id": 50921804,
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+    "score": 339,
+    "by": "eigenBasis",
+    "descendants": 153,
+    "time": 1797438197
+  },
+  {
+    "rank": 10,
+    "id": 50925648,
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
+    "score": 98,
+    "by": "nthypes",
+    "descendants": 36,
+    "time": 1797453113
+  }
+]

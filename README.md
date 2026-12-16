@@ -13,17 +13,17 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10) | [Dec 09](#2026-12-09)
+Recent: [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10)
 
-### [2026](data/2026/) (347/349 days)
+### [2026](data/2026/) (348/350 days)
 
-[**December**](data/2026/12/) (15/15)
+[**December**](data/2026/12/) (16/16)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
-| [**14**](#2026-12-14) | [**15**](#2026-12-15) |  |  |  |  |  |
+| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2194,6 +2194,21 @@ Recent: [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | 
 </details>
 
 ---
+
+## 2026-12-16
+
+*Wednesday*
+
+1. [The end of Anna's Archive](https://annas-archive.gl/) (annas-archive.gl) - 2.0k points by [jarboot](https://news.ycombinator.com/user?id=jarboot), [467 comments](https://news.ycombinator.com/item?id=50924202)
+2. [Own Your Phone Initiative](https://www.ownyourphone.org/) (ownyourphone.org) - 560 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [183 comments](https://news.ycombinator.com/item?id=50925154)
+3. [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) (blog.google) - 202 points by [acossta](https://news.ycombinator.com/user?id=acossta), [82 comments](https://news.ycombinator.com/item?id=50925298)
+4. [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) - 123 points by [pupppet](https://news.ycombinator.com/user?id=pupppet), [26 comments](https://news.ycombinator.com/item?id=50927814)
+5. [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) (dbg.re) - 291 points by [MrFinch](https://news.ycombinator.com/user?id=MrFinch), [80 comments](https://news.ycombinator.com/item?id=50924548)
+6. [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) (redis.io) - 225 points by [wondersky](https://news.ycombinator.com/user?id=wondersky), [64 comments](https://news.ycombinator.com/item?id=50923985)
+7. [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php) (php.net) - 41 points by [xd](https://news.ycombinator.com/user?id=xd), [17 comments](https://news.ycombinator.com/item?id=50925121)
+8. [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html) (lists.x.org) - 123 points by [marmight](https://news.ycombinator.com/user?id=marmight), [37 comments](https://news.ycombinator.com/item?id=50925118)
+9. [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) (fast.ai) - 339 points by [eigenBasis](https://news.ycombinator.com/user?id=eigenBasis), [153 comments](https://news.ycombinator.com/item?id=50921804)
+10. [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember) (dev.meta.ai) - 98 points by [nthypes](https://news.ycombinator.com/user?id=nthypes), [36 comments](https://news.ycombinator.com/item?id=50925648)
 
 ## 2026-12-15
 
