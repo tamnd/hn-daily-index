@@ -13,17 +13,17 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11) | [Dec 10](#2026-12-10)
+Recent: [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11)
 
-### [2026](data/2026/) (348/350 days)
+### [2026](data/2026/) (349/351 days)
 
-[**December**](data/2026/12/) (16/16)
+[**December**](data/2026/12/) (17/17)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
-| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) |  |  |  |  |
+| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2194,6 +2194,21 @@ Recent: [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | 
 </details>
 
 ---
+
+## 2026-12-17
+
+*Thursday*
+
+1. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) (mistral.ai) - 848 points by [terramex](https://news.ycombinator.com/user?id=terramex), [227 comments](https://news.ycombinator.com/item?id=50940325)
+2. [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) (nvd.nist.gov) - 232 points by [mahmoudimus](https://news.ycombinator.com/user?id=mahmoudimus), [52 comments](https://news.ycombinator.com/item?id=50942394)
+3. [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) (openmedia.org) - 1.2k points by [laurex](https://news.ycombinator.com/user?id=laurex), [338 comments](https://news.ycombinator.com/item?id=50936183)
+4. [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) (pangram.com) - 101 points by [Philpax](https://news.ycombinator.com/user?id=Philpax), [42 comments](https://news.ycombinator.com/item?id=50944080)
+5. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) (opencode.ai) - 767 points by [wondersky](https://news.ycombinator.com/user?id=wondersky), [442 comments](https://news.ycombinator.com/item?id=50936753)
+6. [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) (terra.security) - 275 points by [mkmk](https://news.ycombinator.com/user?id=mkmk), [140 comments](https://news.ycombinator.com/item?id=50939439)
+7. [Claude Conjectures](https://www.anthropic.com/conjectures) (anthropic.com) - 439 points by [acossta](https://news.ycombinator.com/user?id=acossta), [251 comments](https://news.ycombinator.com/item?id=50938868)
+8. [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) (github.com) - 21 points by [FedNazar](https://news.ycombinator.com/user?id=FedNazar), [5 comments](https://news.ycombinator.com/item?id=50944081)
+9. [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/) (blog.magnolia-ca.eu) - 104 points by [toomuchtodo](https://news.ycombinator.com/user?id=toomuchtodo), [11 comments](https://news.ycombinator.com/item?id=50942178)
+10. [Internet Friends](https://xkcd.com/3338/) (xkcd.com) - 1.6k points by [bergie](https://news.ycombinator.com/user?id=bergie), [327 comments](https://news.ycombinator.com/item?id=50924121)
 
 ## 2026-12-16
 

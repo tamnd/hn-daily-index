@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50940325,
+    "title": "Mistral 5 Nano and Flash",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "score": 848,
+    "by": "terramex",
+    "descendants": 227,
+    "time": 1797532437
+  },
+  {
+    "rank": 2,
+    "id": 50942394,
+    "title": "Keycloak authentication bypass/account takeover vulnerability",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "score": 232,
+    "by": "mahmoudimus",
+    "descendants": 52,
+    "time": 1797540295
+  },
+  {
+    "rank": 3,
+    "id": 50936183,
+    "title": "Bill C-22's passage is a generational mistake",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "score": 1200,
+    "by": "laurex",
+    "descendants": 338,
+    "time": 1797517492
+  },
+  {
+    "rank": 4,
+    "id": 50944080,
+    "title": "Pangram Bounty Claimed",
+    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "score": 101,
+    "by": "Philpax",
+    "descendants": 42,
+    "time": 1797547568
+  },
+  {
+    "rank": 5,
+    "id": 50936753,
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "score": 767,
+    "by": "wondersky",
+    "descendants": 442,
+    "time": 1797519666
+  },
+  {
+    "rank": 6,
+    "id": 50939439,
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "score": 275,
+    "by": "mkmk",
+    "descendants": 140,
+    "time": 1797529422
+  },
+  {
+    "rank": 7,
+    "id": 50938868,
+    "title": "Claude Conjectures",
+    "url": "https://www.anthropic.com/conjectures",
+    "score": 439,
+    "by": "acossta",
+    "descendants": 251,
+    "time": 1797527134
+  },
+  {
+    "rank": 8,
+    "id": 50944081,
+    "title": "Show HN: Kitten Red \u2013 compression ratios close to zlib -9, LZ4-like decode speed",
+    "url": "https://github.com/FedNazar/KittenRed",
+    "score": 21,
+    "by": "FedNazar",
+    "descendants": 5,
+    "time": 1797547575
+  },
+  {
+    "rank": 9,
+    "id": 50942178,
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "score": 104,
+    "by": "toomuchtodo",
+    "descendants": 11,
+    "time": 1797539457
+  },
+  {
+    "rank": 10,
+    "id": 50924121,
+    "title": "Internet Friends",
+    "url": "https://xkcd.com/3338/",
+    "score": 1632,
+    "by": "bergie",
+    "descendants": 327,
+    "time": 1797447227
+  }
+]
