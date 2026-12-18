@@ -13,17 +13,17 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12) | [Dec 11](#2026-12-11)
+Recent: [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13) | [Dec 12](#2026-12-12)
 
-### [2026](data/2026/) (349/351 days)
+### [2026](data/2026/) (350/352 days)
 
-[**December**](data/2026/12/) (17/17)
+[**December**](data/2026/12/) (18/18)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
-| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) |  |  |  |
+| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2194,6 +2194,21 @@ Recent: [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | 
 </details>
 
 ---
+
+## 2026-12-18
+
+*Friday*
+
+1. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) (project-elyx.github.io) - 808 points by [rendx](https://news.ycombinator.com/user?id=rendx), [257 comments](https://news.ycombinator.com/item?id=50955002)
+2. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) (dev.meta.ai) - 221 points by [giancarlostoro](https://news.ycombinator.com/user?id=giancarlostoro), [68 comments](https://news.ycombinator.com/item?id=50957517)
+3. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) (modulovalue.com) - 54 points by [modulovalue](https://news.ycombinator.com/user?id=modulovalue), [2 comments](https://news.ycombinator.com/item?id=50958822)
+4. [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) (knoxcall.com) - 132 points by [MadrasThorn](https://news.ycombinator.com/user?id=MadrasThorn), [44 comments](https://news.ycombinator.com/item?id=50957204)
+5. [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) (cockroachlabs.com) - 161 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [108 comments](https://news.ycombinator.com/item?id=50957123)
+6. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) (github.com) - 171 points by [V3sr](https://news.ycombinator.com/user?id=V3sr), [65 comments](https://news.ycombinator.com/item?id=50956530)
+7. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) (portwatch-vi.xyz) - 128 points by [notfried](https://news.ycombinator.com/user?id=notfried), [77 comments](https://news.ycombinator.com/item?id=50957790)
+8. [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (github.com) - 181 points by [rendx](https://news.ycombinator.com/user?id=rendx), [12 comments](https://news.ycombinator.com/item?id=50954980)
+9. [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/) (reuters.com) - 186 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [277 comments](https://news.ycombinator.com/item?id=50957554)
+10. [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) (openai.com) - 376 points by [ilkkao](https://news.ycombinator.com/user?id=ilkkao), [164 comments](https://news.ycombinator.com/item?id=50953208)
 
 ## 2026-12-17
 

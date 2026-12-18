@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (17 days)
+- [December](12/) (18 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-18
+
+*Friday*
+
+1. [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) (project-elyx.github.io) - 808 points by [rendx](https://news.ycombinator.com/user?id=rendx), [257 comments](https://news.ycombinator.com/item?id=50955002)
+2. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) (dev.meta.ai) - 221 points by [giancarlostoro](https://news.ycombinator.com/user?id=giancarlostoro), [68 comments](https://news.ycombinator.com/item?id=50957517)
+3. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) (modulovalue.com) - 54 points by [modulovalue](https://news.ycombinator.com/user?id=modulovalue), [2 comments](https://news.ycombinator.com/item?id=50958822)
+4. [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key) (knoxcall.com) - 132 points by [MadrasThorn](https://news.ycombinator.com/user?id=MadrasThorn), [44 comments](https://news.ycombinator.com/item?id=50957204)
+5. [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) (cockroachlabs.com) - 161 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [108 comments](https://news.ycombinator.com/item?id=50957123)
+6. [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) (github.com) - 171 points by [V3sr](https://news.ycombinator.com/user?id=V3sr), [65 comments](https://news.ycombinator.com/item?id=50956530)
+7. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) (portwatch-vi.xyz) - 128 points by [notfried](https://news.ycombinator.com/user?id=notfried), [77 comments](https://news.ycombinator.com/item?id=50957790)
+8. [Swarmholler: Search Anna's Archive and other book and paper catalogs offline](https://github.com/emberian/swarmholler) (github.com) - 181 points by [rendx](https://news.ycombinator.com/user?id=rendx), [12 comments](https://news.ycombinator.com/item?id=50954980)
+9. [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/) (reuters.com) - 186 points by [aghuang](https://news.ycombinator.com/user?id=aghuang), [277 comments](https://news.ycombinator.com/item?id=50957554)
+10. [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) (openai.com) - 376 points by [ilkkao](https://news.ycombinator.com/user?id=ilkkao), [164 comments](https://news.ycombinator.com/item?id=50953208)
 
 ## 2026-12-17
 
