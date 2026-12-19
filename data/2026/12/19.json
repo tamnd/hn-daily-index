@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50971112,
+    "title": "Don't Pay Claude API Rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "score": 209,
+    "by": "lukasschwab",
+    "descendants": 86,
+    "time": 1797720427
+  },
+  {
+    "rank": 2,
+    "id": 50968353,
+    "title": "Tell HN: Opus 5.5 refuses to work on any \u201cbiology-adjacent\u201d code",
+    "url": "",
+    "score": 951,
+    "by": "f6v",
+    "descendants": 331,
+    "time": 1797704970
+  },
+  {
+    "rank": 3,
+    "id": 50965110,
+    "title": "What code looks like when you're blind",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "score": 153,
+    "by": "mwcampbell",
+    "descendants": 22,
+    "time": 1797689405
+  },
+  {
+    "rank": 4,
+    "id": 50955613,
+    "title": "City Wikis could make the internet kinda fun again",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "score": 126,
+    "by": "cookmeplox",
+    "descendants": 37,
+    "time": 1797619630
+  },
+  {
+    "rank": 5,
+    "id": 50961166,
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "score": 143,
+    "by": "thunderbong",
+    "descendants": 69,
+    "time": 1797652115
+  },
+  {
+    "rank": 6,
+    "id": 50969462,
+    "title": "Mateo Fl\u00f3rez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+    "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+    "score": 54,
+    "by": "embedding-shape",
+    "descendants": 1,
+    "time": 1797710521
+  },
+  {
+    "rank": 7,
+    "id": 50951469,
+    "title": "Notes from atop the A.I. summit",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "score": 96,
+    "by": "jashkenas",
+    "descendants": 40,
+    "time": 1797601959
+  },
+  {
+    "rank": 8,
+    "id": 50945868,
+    "title": "FLAME: Modified LAME MP3 encoder",
+    "url": "https://github.com/marcoarment/flame",
+    "score": 86,
+    "by": "josephduffy",
+    "descendants": 27,
+    "time": 1797558465
+  },
+  {
+    "rank": 9,
+    "id": 50967977,
+    "title": "Brilliant computer chip Din\u00e9 weaving",
+    "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+    "score": 122,
+    "by": "todsacerdoti",
+    "descendants": 16,
+    "time": 1797703086
+  },
+  {
+    "rank": 10,
+    "id": 50965083,
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "score": 1866,
+    "by": "fauigerzigerk",
+    "descendants": 681,
+    "time": 1797689184
+  }
+]

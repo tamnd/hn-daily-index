@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (18 days)
+- [December](12/) (19 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-19
+
+*Saturday*
+
+1. [Don't Pay Claude API Rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) (lukasschwab.me) - 209 points by [lukasschwab](https://news.ycombinator.com/user?id=lukasschwab), [86 comments](https://news.ycombinator.com/item?id=50971112)
+2. [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) - 951 points by [f6v](https://news.ycombinator.com/user?id=f6v), [331 comments](https://news.ycombinator.com/item?id=50968353)
+3. [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) (quin.fyi) - 153 points by [mwcampbell](https://news.ycombinator.com/user?id=mwcampbell), [22 comments](https://news.ycombinator.com/item?id=50965110)
+4. [City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again) (weirdgloop.org) - 126 points by [cookmeplox](https://news.ycombinator.com/user?id=cookmeplox), [37 comments](https://news.ycombinator.com/item?id=50955613)
+5. [Woman experienced 'hibernation-like' state in winter for more than 30 years](https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter) (theguardian.com) - 143 points by [thunderbong](https://news.ycombinator.com/user?id=thunderbong), [69 comments](https://news.ycombinator.com/item?id=50961166)
+6. [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html) (en.ara.cat) - 54 points by [embedding-shape](https://news.ycombinator.com/user?id=embedding-shape), [1 comments](https://news.ycombinator.com/item?id=50969462)
+7. [Notes from atop the A.I. summit](https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm) (idlewords.com) - 96 points by [jashkenas](https://news.ycombinator.com/user?id=jashkenas), [40 comments](https://news.ycombinator.com/item?id=50951469)
+8. [FLAME: Modified LAME MP3 encoder](https://github.com/marcoarment/flame) (github.com) - 86 points by [josephduffy](https://news.ycombinator.com/user?id=josephduffy), [27 comments](https://news.ycombinator.com/item?id=50945868)
+9. [Brilliant computer chip Diné weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) (righto.com) - 122 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [16 comments](https://news.ycombinator.com/item?id=50967977)
+10. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) (twitter.com) - 1.9k points by [fauigerzigerk](https://news.ycombinator.com/user?id=fauigerzigerk), [681 comments](https://news.ycombinator.com/item?id=50965083)
 
 ## 2026-12-18
 
