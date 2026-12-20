@@ -13,17 +13,17 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14) | [Dec 13](#2026-12-13)
+Recent: [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14)
 
-### [2026](data/2026/) (351/353 days)
+### [2026](data/2026/) (352/354 days)
 
-[**December**](data/2026/12/) (19/19)
+[**December**](data/2026/12/) (20/20)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
-| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) |  |
+| [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2194,6 +2194,21 @@ Recent: [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | 
 </details>
 
 ---
+
+## 2026-12-20
+
+*Sunday*
+
+1. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) (paul.koeck.dev) - 318 points by [sdko](https://news.ycombinator.com/user?id=sdko), [98 comments](https://news.ycombinator.com/item?id=50980867)
+2. [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) (sebastianraschka.com) - 301 points by [ModelForge](https://news.ycombinator.com/user?id=ModelForge), [41 comments](https://news.ycombinator.com/item?id=50952276)
+3. [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) - 330 points by [csomar](https://news.ycombinator.com/user?id=csomar), [777 comments](https://news.ycombinator.com/item?id=50977627)
+4. [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) (core77.com) - 104 points by [surprisetalk](https://news.ycombinator.com/user?id=surprisetalk), [31 comments](https://news.ycombinator.com/item?id=50935846)
+5. [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) (github.com) - 40 points by [wojfilgames](https://news.ycombinator.com/user?id=wojfilgames), [3 comments](https://news.ycombinator.com/item?id=50981562)
+6. [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) (blog.yossarian.net) - 123 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [16 comments](https://news.ycombinator.com/item?id=50979750)
+7. [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) - 395 points by [johndamaia](https://news.ycombinator.com/user?id=johndamaia), [178 comments](https://news.ycombinator.com/item?id=50975131)
+8. [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (openai.com) - 24 points by [hatgfx](https://news.ycombinator.com/user?id=hatgfx), [2 comments](https://news.ycombinator.com/item?id=50982847)
+9. [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) (petervijeh.com) - 9 points by [p-s-v](https://news.ycombinator.com/user?id=p-s-v), [0 comments](https://news.ycombinator.com/item?id=50982994)
+10. [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) (luxir.org) - 97 points by [kordlessagain](https://news.ycombinator.com/user?id=kordlessagain), [17 comments](https://news.ycombinator.com/item?id=50979538)
 
 ## 2026-12-19
 

@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (19 days)
+- [December](12/) (20 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-20
+
+*Sunday*
+
+1. [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) (paul.koeck.dev) - 318 points by [sdko](https://news.ycombinator.com/user?id=sdko), [98 comments](https://news.ycombinator.com/item?id=50980867)
+2. [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) (sebastianraschka.com) - 301 points by [ModelForge](https://news.ycombinator.com/user?id=ModelForge), [41 comments](https://news.ycombinator.com/item?id=50952276)
+3. [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) - 330 points by [csomar](https://news.ycombinator.com/user?id=csomar), [777 comments](https://news.ycombinator.com/item?id=50977627)
+4. [The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer](https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer) (core77.com) - 104 points by [surprisetalk](https://news.ycombinator.com/user?id=surprisetalk), [31 comments](https://news.ycombinator.com/item?id=50935846)
+5. [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka) (github.com) - 40 points by [wojfilgames](https://news.ycombinator.com/user?id=wojfilgames), [3 comments](https://news.ycombinator.com/item?id=50981562)
+6. [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug) (blog.yossarian.net) - 123 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [16 comments](https://news.ycombinator.com/item?id=50979750)
+7. [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) - 395 points by [johndamaia](https://news.ycombinator.com/user?id=johndamaia), [178 comments](https://news.ycombinator.com/item?id=50975131)
+8. [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (openai.com) - 24 points by [hatgfx](https://news.ycombinator.com/user?id=hatgfx), [2 comments](https://news.ycombinator.com/item?id=50982847)
+9. [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages) (petervijeh.com) - 9 points by [p-s-v](https://news.ycombinator.com/user?id=p-s-v), [0 comments](https://news.ycombinator.com/item?id=50982994)
+10. [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/) (luxir.org) - 97 points by [kordlessagain](https://news.ycombinator.com/user?id=kordlessagain), [17 comments](https://news.ycombinator.com/item?id=50979538)
 
 ## 2026-12-19
 
