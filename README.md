@@ -13,17 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15) | [Dec 14](#2026-12-14)
+Recent: [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15)
 
-### [2026](data/2026/) (352/354 days)
+### [2026](data/2026/) (353/355 days)
 
-[**December**](data/2026/12/) (20/20)
+[**December**](data/2026/12/) (21/21)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
+| [**21**](#2026-12-21) |  |  |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2194,6 +2195,21 @@ Recent: [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | 
 </details>
 
 ---
+
+## 2026-12-21
+
+*Monday*
+
+1. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (anthropic.com) - 880 points by [_hmj](https://news.ycombinator.com/user?id=_hmj), [1021 comments](https://news.ycombinator.com/item?id=50995718)
+2. [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) (jonat.li) - 461 points by [davidyli](https://news.ycombinator.com/user?id=davidyli), [119 comments](https://news.ycombinator.com/item?id=50997088)
+3. [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) (claude.ai) - 79 points by [ubutler](https://news.ycombinator.com/user?id=ubutler), [9 comments](https://news.ycombinator.com/item?id=50999227)
+4. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) (commontraces.org) - 281 points by [MonLiH](https://news.ycombinator.com/user?id=MonLiH), [36 comments](https://news.ycombinator.com/item?id=50996047)
+5. [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/) (cgd.pt) - 163 points by [pranshuchittora](https://news.ycombinator.com/user?id=pranshuchittora), [77 comments](https://news.ycombinator.com/item?id=50997270)
+6. [Pi Roam](https://pi.dev/roam) (pi.dev) - 640 points by [warthog](https://news.ycombinator.com/user?id=warthog), [190 comments](https://news.ycombinator.com/item?id=50993391)
+7. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) (antigravity.google) - 331 points by [xnx](https://news.ycombinator.com/user?id=xnx), [115 comments](https://news.ycombinator.com/item?id=50994007)
+8. [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update) (gamemaker.io) - 18 points by [ajdude](https://news.ycombinator.com/user?id=ajdude), [3 comments](https://news.ycombinator.com/item?id=50999149)
+9. [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) (support.apple.com) - 64 points by [screenact-app](https://news.ycombinator.com/user?id=screenact-app), [42 comments](https://news.ycombinator.com/item?id=50997263)
+10. [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) (frontiermodelforum.org) - 93 points by [antimora](https://news.ycombinator.com/user?id=antimora), [58 comments](https://news.ycombinator.com/item?id=50995231)
 
 ## 2026-12-20
 

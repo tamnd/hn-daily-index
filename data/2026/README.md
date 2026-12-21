@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (20 days)
+- [December](12/) (21 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-21
+
+*Monday*
+
+1. [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (anthropic.com) - 880 points by [_hmj](https://news.ycombinator.com/user?id=_hmj), [1021 comments](https://news.ycombinator.com/item?id=50995718)
+2. [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) (jonat.li) - 461 points by [davidyli](https://news.ycombinator.com/user?id=davidyli), [119 comments](https://news.ycombinator.com/item?id=50997088)
+3. [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) (claude.ai) - 79 points by [ubutler](https://news.ycombinator.com/user?id=ubutler), [9 comments](https://news.ycombinator.com/item?id=50999227)
+4. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) (commontraces.org) - 281 points by [MonLiH](https://news.ycombinator.com/user?id=MonLiH), [36 comments](https://news.ycombinator.com/item?id=50996047)
+5. [Portugal's largest bank shuts website and app after cyberattack](https://www.cgd.pt/) (cgd.pt) - 163 points by [pranshuchittora](https://news.ycombinator.com/user?id=pranshuchittora), [77 comments](https://news.ycombinator.com/item?id=50997270)
+6. [Pi Roam](https://pi.dev/roam) (pi.dev) - 640 points by [warthog](https://news.ycombinator.com/user?id=warthog), [190 comments](https://news.ycombinator.com/item?id=50993391)
+7. [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile/) (antigravity.google) - 331 points by [xnx](https://news.ycombinator.com/user?id=xnx), [115 comments](https://news.ycombinator.com/item?id=50994007)
+8. [An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update) (gamemaker.io) - 18 points by [ajdude](https://news.ycombinator.com/user?id=ajdude), [3 comments](https://news.ycombinator.com/item?id=50999149)
+9. [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285) (support.apple.com) - 64 points by [screenact-app](https://news.ycombinator.com/user?id=screenact-app), [42 comments](https://news.ycombinator.com/item?id=50997263)
+10. [Nvidia and SpaceXSI Join the Frontier Model Forum](https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/) (frontiermodelforum.org) - 93 points by [antimora](https://news.ycombinator.com/user?id=antimora), [58 comments](https://news.ycombinator.com/item?id=50995231)
 
 ## 2026-12-20
 
