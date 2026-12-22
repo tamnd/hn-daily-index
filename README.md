@@ -13,18 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16) | [Dec 15](#2026-12-15)
+Recent: [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16)
 
-### [2026](data/2026/) (353/355 days)
+### [2026](data/2026/) (354/356 days)
 
-[**December**](data/2026/12/) (21/21)
+[**December**](data/2026/12/) (22/22)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
-| [**21**](#2026-12-21) |  |  |  |  |  |  |
+| [**21**](#2026-12-21) | [**22**](#2026-12-22) |  |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2195,21 @@ Recent: [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | 
 </details>
 
 ---
+
+## 2026-12-22
+
+*Tuesday*
+
+1. [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) (space.com) - 846 points by [iamronaldo](https://news.ycombinator.com/user?id=iamronaldo), [477 comments](https://news.ycombinator.com/item?id=51012156)
+2. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) (openrouter.ai) - 298 points by [Seattle3503](https://news.ycombinator.com/user?id=Seattle3503), [115 comments](https://news.ycombinator.com/item?id=51012951)
+3. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) (mistral.ai) - 1.2k points by [notfried](https://news.ycombinator.com/user?id=notfried), [249 comments](https://news.ycombinator.com/item?id=51008586)
+4. [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) - 346 points by [surprisetalk](https://news.ycombinator.com/user?id=surprisetalk), [40 comments](https://news.ycombinator.com/item?id=51008888)
+5. [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) (humanparadox.org) - 288 points by [colingauvin](https://news.ycombinator.com/user?id=colingauvin), [89 comments](https://news.ycombinator.com/item?id=51011848)
+6. [New York governor vetoes threat to the open web](https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web) (eff.org) - 240 points by [hn_acker](https://news.ycombinator.com/user?id=hn_acker), [50 comments](https://news.ycombinator.com/item?id=50998293)
+7. [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) (mistral.ai) - 77 points by [perks_12](https://news.ycombinator.com/user?id=perks_12), [13 comments](https://news.ycombinator.com/item?id=51014479)
+8. [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) (blog.google) - 191 points by [xnx](https://news.ycombinator.com/user?id=xnx), [67 comments](https://news.ycombinator.com/item?id=51012173)
+9. [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/) (tellviolet.com) - 37 points by [ENadyr](https://news.ycombinator.com/user?id=ENadyr), [7 comments](https://news.ycombinator.com/item?id=51015197)
+10. [Linux on Apple Silicon M1-M6](https://aurorasilicon.org/) (aurorasilicon.org) - 712 points by [jgoyvaerts](https://news.ycombinator.com/user?id=jgoyvaerts), [606 comments](https://news.ycombinator.com/item?id=51006486)
 
 ## 2026-12-21
 
