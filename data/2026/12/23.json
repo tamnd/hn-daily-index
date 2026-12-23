@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 50999769,
+    "title": "We are entering the software singularity",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "score": 259,
+    "by": "carnevalem",
+    "descendants": 343,
+    "time": 1797898964
+  },
+  {
+    "rank": 2,
+    "id": 51025885,
+    "title": "Shellvetica",
+    "url": "https://eieio.games/shellvetica/",
+    "score": 878,
+    "by": "samwho",
+    "descendants": 125,
+    "time": 1798046028
+  },
+  {
+    "rank": 3,
+    "id": 51026332,
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "score": 308,
+    "by": "hubraumhugo",
+    "descendants": 150,
+    "time": 1798048010
+  },
+  {
+    "rank": 4,
+    "id": 51028154,
+    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "score": 116,
+    "by": "hasheddan",
+    "descendants": 29,
+    "time": 1798056131
+  },
+  {
+    "rank": 5,
+    "id": 51028780,
+    "title": "Paged Out Issue #10 [pdf]",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "score": 111,
+    "by": "todsacerdoti",
+    "descendants": 11,
+    "time": 1798059450
+  },
+  {
+    "rank": 6,
+    "id": 51027707,
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "url": "",
+    "score": 326,
+    "by": "stackghost",
+    "descendants": 145,
+    "time": 1798053981
+  },
+  {
+    "rank": 7,
+    "id": 51029028,
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "score": 57,
+    "by": "pavel_lishin",
+    "descendants": 19,
+    "time": 1798060695
+  },
+  {
+    "rank": 8,
+    "id": 51028871,
+    "title": "Exercise does not cause Atrial Fibrillation in men",
+    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+    "score": 49,
+    "by": "PaulHoule",
+    "descendants": 22,
+    "time": 1798059881
+  },
+  {
+    "rank": 9,
+    "id": 51025260,
+    "title": "Beating optimized CUDA with ordinary Rust",
+    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+    "score": 278,
+    "by": "solaarphunk",
+    "descendants": 112,
+    "time": 1798043360
+  },
+  {
+    "rank": 10,
+    "id": 51028083,
+    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "score": 97,
+    "by": "rtam07",
+    "descendants": 51,
+    "time": 1798055785
+  }
+]

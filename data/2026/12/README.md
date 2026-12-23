@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-23 (Wednesday)](#2026-12-23)
 - [2026-12-22 (Tuesday)](#2026-12-22)
 - [2026-12-21 (Monday)](#2026-12-21)
 - [2026-12-20 (Sunday)](#2026-12-20)
@@ -26,6 +27,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-23
+
+*Wednesday*
+
+1. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (borischerny.com) - 259 points by [carnevalem](https://news.ycombinator.com/user?id=carnevalem), [343 comments](https://news.ycombinator.com/item?id=50999769)
+2. [Shellvetica](https://eieio.games/shellvetica/) (eieio.games) - 878 points by [samwho](https://news.ycombinator.com/user?id=samwho), [125 comments](https://news.ycombinator.com/item?id=51025885)
+3. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) (adriankrebs.ch) - 308 points by [hubraumhugo](https://news.ycombinator.com/user?id=hubraumhugo), [150 comments](https://news.ycombinator.com/item?id=51026332)
+4. [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) (righto.com) - 116 points by [hasheddan](https://news.ycombinator.com/user?id=hasheddan), [29 comments](https://news.ycombinator.com/item?id=51028154)
+5. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) (pagedout.institute) - 111 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [11 comments](https://news.ycombinator.com/item?id=51028780)
+6. [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) - 326 points by [stackghost](https://news.ycombinator.com/user?id=stackghost), [145 comments](https://news.ycombinator.com/item?id=51027707)
+7. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) (jamanetwork.com) - 57 points by [pavel_lishin](https://news.ycombinator.com/user?id=pavel_lishin), [19 comments](https://news.ycombinator.com/item?id=51029028)
+8. [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) (hippocraticpost.com) - 49 points by [PaulHoule](https://news.ycombinator.com/user?id=PaulHoule), [22 comments](https://news.ycombinator.com/item?id=51028871)
+9. [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) (vectorware.com) - 278 points by [solaarphunk](https://news.ycombinator.com/user?id=solaarphunk), [112 comments](https://news.ycombinator.com/item?id=51025260)
+10. [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) (e2b.dev) - 97 points by [rtam07](https://news.ycombinator.com/user?id=rtam07), [51 comments](https://news.ycombinator.com/item?id=51028083)
 
 ## 2026-12-22
 

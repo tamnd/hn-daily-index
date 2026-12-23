@@ -13,18 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17) | [Dec 16](#2026-12-16)
+Recent: [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18) | [Dec 17](#2026-12-17)
 
-### [2026](data/2026/) (354/356 days)
+### [2026](data/2026/) (355/357 days)
 
-[**December**](data/2026/12/) (22/22)
+[**December**](data/2026/12/) (23/23)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
-| [**21**](#2026-12-21) | [**22**](#2026-12-22) |  |  |  |  |  |
+| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2195,21 @@ Recent: [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | 
 </details>
 
 ---
+
+## 2026-12-23
+
+*Wednesday*
+
+1. [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) (borischerny.com) - 259 points by [carnevalem](https://news.ycombinator.com/user?id=carnevalem), [343 comments](https://news.ycombinator.com/item?id=50999769)
+2. [Shellvetica](https://eieio.games/shellvetica/) (eieio.games) - 878 points by [samwho](https://news.ycombinator.com/user?id=samwho), [125 comments](https://news.ycombinator.com/item?id=51025885)
+3. [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) (adriankrebs.ch) - 308 points by [hubraumhugo](https://news.ycombinator.com/user?id=hubraumhugo), [150 comments](https://news.ycombinator.com/item?id=51026332)
+4. [Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)](http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html) (righto.com) - 116 points by [hasheddan](https://news.ycombinator.com/user?id=hasheddan), [29 comments](https://news.ycombinator.com/item?id=51028154)
+5. [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf) (pagedout.institute) - 111 points by [todsacerdoti](https://news.ycombinator.com/user?id=todsacerdoti), [11 comments](https://news.ycombinator.com/item?id=51028780)
+6. [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) - 326 points by [stackghost](https://news.ycombinator.com/user?id=stackghost), [145 comments](https://news.ycombinator.com/item?id=51027707)
+7. [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e) (jamanetwork.com) - 57 points by [pavel_lishin](https://news.ycombinator.com/user?id=pavel_lishin), [19 comments](https://news.ycombinator.com/item?id=51029028)
+8. [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/) (hippocraticpost.com) - 49 points by [PaulHoule](https://news.ycombinator.com/user?id=PaulHoule), [22 comments](https://news.ycombinator.com/item?id=51028871)
+9. [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/) (vectorware.com) - 278 points by [solaarphunk](https://news.ycombinator.com/user?id=solaarphunk), [112 comments](https://news.ycombinator.com/item?id=51025260)
+10. [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) (e2b.dev) - 97 points by [rtam07](https://news.ycombinator.com/user?id=rtam07), [51 comments](https://news.ycombinator.com/item?id=51028083)
 
 ## 2026-12-22
 
