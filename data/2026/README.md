@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (23 days)
+- [December](12/) (24 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-24
+
+*Thursday*
+
+1. [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) (semafor.com) - 859 points by [jorispeeters](https://news.ycombinator.com/user?id=jorispeeters), [312 comments](https://news.ycombinator.com/item?id=51027595)
+2. [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) (gist.github.com) - 563 points by [abalashov](https://news.ycombinator.com/user?id=abalashov), [75 comments](https://news.ycombinator.com/item?id=50991550)
+3. [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) (openwall.com) - 226 points by [amlweems](https://news.ycombinator.com/user?id=amlweems), [40 comments](https://news.ycombinator.com/item?id=51041924)
+4. [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) (calif.io) - 74 points by [tech234a](https://news.ycombinator.com/user?id=tech234a), [10 comments](https://news.ycombinator.com/item?id=51043148)
+5. [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) (jeffgeerling.com) - 384 points by [trollied](https://news.ycombinator.com/user?id=trollied), [184 comments](https://news.ycombinator.com/item?id=51039008)
+6. [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine) (github.com) - 21 points by [cde](https://news.ycombinator.com/user?id=cde), [19 comments](https://news.ycombinator.com/item?id=51043687)
+7. [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/) (arjunbajaj.com) - 69 points by [arjunbajaj](https://news.ycombinator.com/user?id=arjunbajaj), [14 comments](https://news.ycombinator.com/item?id=51042528)
+8. [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) (nsarchive.gwu.edu) - 173 points by [Jimmc414](https://news.ycombinator.com/user?id=Jimmc414), [71 comments](https://news.ycombinator.com/item?id=51040075)
+9. [Dutch court orders Meta to halt sales of smart glasses in the Netherlands](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) (reuters.com) - 625 points by [jacquesm](https://news.ycombinator.com/user?id=jacquesm), [983 comments](https://news.ycombinator.com/item?id=51036098)
+10. [The hard problem of consciousness doesn't correlate with anything](https://www.astralcodexten.com/p/the-hard-problem-of-consciousness) (astralcodexten.com) - 143 points by [paulpauper](https://news.ycombinator.com/user?id=paulpauper), [236 comments](https://news.ycombinator.com/item?id=51030842)
 
 ## 2026-12-23
 

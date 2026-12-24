@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 51027595,
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "score": 859,
+    "by": "jorispeeters",
+    "descendants": 312,
+    "time": 1798053465
+  },
+  {
+    "rank": 2,
+    "id": 50991550,
+    "title": "Getting Started with Open Models",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+    "score": 563,
+    "by": "abalashov",
+    "descendants": 75,
+    "time": 1797865191
+  },
+  {
+    "rank": 3,
+    "id": 51041924,
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "score": 226,
+    "by": "amlweems",
+    "descendants": 40,
+    "time": 1798141685
+  },
+  {
+    "rank": 4,
+    "id": 51043148,
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "score": 74,
+    "by": "tech234a",
+    "descendants": 10,
+    "time": 1798148551
+  },
+  {
+    "rank": 5,
+    "id": 51039008,
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "score": 384,
+    "by": "trollied",
+    "descendants": 184,
+    "time": 1798126971
+  },
+  {
+    "rank": 6,
+    "id": 51043687,
+    "title": "Ombrine \u2013 a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
+    "score": 21,
+    "by": "cde",
+    "descendants": 19,
+    "time": 1798151843
+  },
+  {
+    "rank": 7,
+    "id": 51042528,
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "score": 69,
+    "by": "arjunbajaj",
+    "descendants": 14,
+    "time": 1798144816
+  },
+  {
+    "rank": 8,
+    "id": 51040075,
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "score": 173,
+    "by": "Jimmc414",
+    "descendants": 71,
+    "time": 1798131901
+  },
+  {
+    "rank": 9,
+    "id": 51036098,
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "score": 625,
+    "by": "jacquesm",
+    "descendants": 983,
+    "time": 1798111402
+  },
+  {
+    "rank": 10,
+    "id": 51030842,
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "score": 143,
+    "by": "paulpauper",
+    "descendants": 236,
+    "time": 1798069816
+  }
+]
