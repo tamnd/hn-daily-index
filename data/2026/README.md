@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (24 days)
+- [December](12/) (25 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-25
+
+*Friday*
+
+1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) (freenet.org) - 600 points by [theanonymousone](https://news.ycombinator.com/user?id=theanonymousone), [193 comments](https://news.ycombinator.com/item?id=51052051)
+2. [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone) (spectrum.ieee.org) - 24 points by [sohkamyung](https://news.ycombinator.com/user?id=sohkamyung), [4 comments](https://news.ycombinator.com/item?id=51054657)
+3. [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) (highcaffeinecontent.com) - 67 points by [czottmann](https://news.ycombinator.com/user?id=czottmann), [29 comments](https://news.ycombinator.com/item?id=51054158)
+4. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) - 81 points by [floweronthehill](https://news.ycombinator.com/user?id=floweronthehill), [193 comments](https://news.ycombinator.com/item?id=51053147)
+5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/) (washingtonpost.com) - 91 points by [tosh](https://news.ycombinator.com/user?id=tosh), [1 comments](https://news.ycombinator.com/item?id=51052363)
+6. [Inference Cooperative](https://docs.inference.coop/) (docs.inference.coop) - 263 points by [ntnsndr](https://news.ycombinator.com/user?id=ntnsndr), [99 comments](https://news.ycombinator.com/item?id=51050669)
+7. [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) (mpov.timmorgan.org) - 74 points by [azhenley](https://news.ycombinator.com/user?id=azhenley), [50 comments](https://news.ycombinator.com/item?id=51053272)
+8. [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) (github.com) - 87 points by [aiNohY6g](https://news.ycombinator.com/user?id=aiNohY6g), [32 comments](https://news.ycombinator.com/item?id=51053511)
+9. [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/) (johncarlosbaez.wordpress.com) - 80 points by [lokicik](https://news.ycombinator.com/user?id=lokicik), [27 comments](https://news.ycombinator.com/item?id=51049767)
+10. [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912) (nautil.us) - 53 points by [Tomte](https://news.ycombinator.com/user?id=Tomte), [10 comments](https://news.ycombinator.com/item?id=51051998)
 
 ## 2026-12-24
 

@@ -13,18 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19) | [Dec 18](#2026-12-18)
+Recent: [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19)
 
-### [2026](data/2026/) (356/358 days)
+### [2026](data/2026/) (357/359 days)
 
-[**December**](data/2026/12/) (24/24)
+[**December**](data/2026/12/) (25/25)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
-| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) |  |  |  |
+| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2195,21 @@ Recent: [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | 
 </details>
 
 ---
+
+## 2026-12-25
+
+*Friday*
+
+1. [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/) (freenet.org) - 600 points by [theanonymousone](https://news.ycombinator.com/user?id=theanonymousone), [193 comments](https://news.ycombinator.com/item?id=51052051)
+2. [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone) (spectrum.ieee.org) - 24 points by [sohkamyung](https://news.ycombinator.com/user?id=sohkamyung), [4 comments](https://news.ycombinator.com/item?id=51054657)
+3. [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era) (highcaffeinecontent.com) - 67 points by [czottmann](https://news.ycombinator.com/user?id=czottmann), [29 comments](https://news.ycombinator.com/item?id=51054158)
+4. [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147) - 81 points by [floweronthehill](https://news.ycombinator.com/user?id=floweronthehill), [193 comments](https://news.ycombinator.com/item?id=51053147)
+5. [Astronauts conduct Christmas Eve spacewalk to repair ISS](https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/) (washingtonpost.com) - 91 points by [tosh](https://news.ycombinator.com/user?id=tosh), [1 comments](https://news.ycombinator.com/item?id=51052363)
+6. [Inference Cooperative](https://docs.inference.coop/) (docs.inference.coop) - 263 points by [ntnsndr](https://news.ycombinator.com/user?id=ntnsndr), [99 comments](https://news.ycombinator.com/item?id=51050669)
+7. [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/) (mpov.timmorgan.org) - 74 points by [azhenley](https://news.ycombinator.com/user?id=azhenley), [50 comments](https://news.ycombinator.com/item?id=51053272)
+8. [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox) (github.com) - 87 points by [aiNohY6g](https://news.ycombinator.com/user?id=aiNohY6g), [32 comments](https://news.ycombinator.com/item?id=51053511)
+9. [Post-Millennium Problem 1](https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/) (johncarlosbaez.wordpress.com) - 80 points by [lokicik](https://news.ycombinator.com/user?id=lokicik), [27 comments](https://news.ycombinator.com/item?id=51049767)
+10. [World's largest telescope dome perform its first half-turn](https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912) (nautil.us) - 53 points by [Tomte](https://news.ycombinator.com/user?id=Tomte), [10 comments](https://news.ycombinator.com/item?id=51051998)
 
 ## 2026-12-24
 
