@@ -2,7 +2,7 @@
 
 Top 10 Hacker News stories for each day in 2026.
 
-- [December](12/) (25 days)
+- [December](12/) (26 days)
 - [November](11/) (30 days)
 - [October](10/) (29 days)
 - [September](09/) (30 days)
@@ -16,6 +16,21 @@ Top 10 Hacker News stories for each day in 2026.
 - [January](01/) (31 days)
 
 ---
+
+## 2026-12-26
+
+*Saturday*
+
+1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (epoch.ai) - 712 points by [ksec](https://news.ycombinator.com/user?id=ksec), [300 comments](https://news.ycombinator.com/item?id=51062875)
+2. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) (lesswrong.com) - 96 points by [dguard](https://news.ycombinator.com/user?id=dguard), [19 comments](https://news.ycombinator.com/item?id=51066798)
+3. [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) (ukpirateradio.co.uk) - 109 points by [rdmuser](https://news.ycombinator.com/user?id=rdmuser), [30 comments](https://news.ycombinator.com/item?id=51066416)
+4. [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) (michiganmedicine.org) - 231 points by [geox](https://news.ycombinator.com/user?id=geox), [53 comments](https://news.ycombinator.com/item?id=51055663)
+5. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) - 1.2k points by [thelamer](https://news.ycombinator.com/user?id=thelamer), [872 comments](https://news.ycombinator.com/item?id=51061881)
+6. [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (rysana.com) - 79 points by [magoghm](https://news.ycombinator.com/user?id=magoghm), [56 comments](https://news.ycombinator.com/item?id=51066178)
+7. [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html) (slate.com) - 11 points by [flannery](https://news.ycombinator.com/user?id=flannery), [0 comments](https://news.ycombinator.com/item?id=51068052)
+8. [State of Obsidian 2026](https://obsidian.md/2026/) (obsidian.md) - 33 points by [kepano](https://news.ycombinator.com/user?id=kepano), [11 comments](https://news.ycombinator.com/item?id=51067212)
+9. [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) (stepsecurity.io) - 130 points by [acossta](https://news.ycombinator.com/user?id=acossta), [57 comments](https://news.ycombinator.com/item?id=51063954)
+10. [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) (archaeologymag.com) - 146 points by [geox](https://news.ycombinator.com/user?id=geox), [29 comments](https://news.ycombinator.com/item?id=51057952)
 
 ## 2026-12-25
 

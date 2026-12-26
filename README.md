@@ -13,18 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20) | [Dec 19](#2026-12-19)
+Recent: [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20)
 
-### [2026](data/2026/) (357/359 days)
+### [2026](data/2026/) (358/360 days)
 
-[**December**](data/2026/12/) (25/25)
+[**December**](data/2026/12/) (26/26)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
-| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) |  |  |
+| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2195,21 @@ Recent: [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | 
 </details>
 
 ---
+
+## 2026-12-26
+
+*Saturday*
+
+1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) (epoch.ai) - 712 points by [ksec](https://news.ycombinator.com/user?id=ksec), [300 comments](https://news.ycombinator.com/item?id=51062875)
+2. [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) (lesswrong.com) - 96 points by [dguard](https://news.ycombinator.com/user?id=dguard), [19 comments](https://news.ycombinator.com/item?id=51066798)
+3. [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) (ukpirateradio.co.uk) - 109 points by [rdmuser](https://news.ycombinator.com/user?id=rdmuser), [30 comments](https://news.ycombinator.com/item?id=51066416)
+4. [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) (michiganmedicine.org) - 231 points by [geox](https://news.ycombinator.com/user?id=geox), [53 comments](https://news.ycombinator.com/item?id=51055663)
+5. [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) - 1.2k points by [thelamer](https://news.ycombinator.com/user?id=thelamer), [872 comments](https://news.ycombinator.com/item?id=51061881)
+6. [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (rysana.com) - 79 points by [magoghm](https://news.ycombinator.com/user?id=magoghm), [56 comments](https://news.ycombinator.com/item?id=51066178)
+7. [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html) (slate.com) - 11 points by [flannery](https://news.ycombinator.com/user?id=flannery), [0 comments](https://news.ycombinator.com/item?id=51068052)
+8. [State of Obsidian 2026](https://obsidian.md/2026/) (obsidian.md) - 33 points by [kepano](https://news.ycombinator.com/user?id=kepano), [11 comments](https://news.ycombinator.com/item?id=51067212)
+9. [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root) (stepsecurity.io) - 130 points by [acossta](https://news.ycombinator.com/user?id=acossta), [57 comments](https://news.ycombinator.com/item?id=51063954)
+10. [Pebble mosaic found at the school where Aristotle taught Alexander the Great](https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/) (archaeologymag.com) - 146 points by [geox](https://news.ycombinator.com/user?id=geox), [29 comments](https://news.ycombinator.com/item?id=51057952)
 
 ## 2026-12-25
 
