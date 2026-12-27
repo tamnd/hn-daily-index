@@ -13,18 +13,18 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21) | [Dec 20](#2026-12-20)
+Recent: [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21)
 
-### [2026](data/2026/) (358/360 days)
+### [2026](data/2026/) (359/361 days)
 
-[**December**](data/2026/12/) (26/26)
+[**December**](data/2026/12/) (27/27)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  | [**1**](#2026-12-01) | [**2**](#2026-12-02) | [**3**](#2026-12-03) | [**4**](#2026-12-04) | [**5**](#2026-12-05) | [**6**](#2026-12-06) |
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
-| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) |  |
+| [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) | [**27**](#2026-12-27) |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2195,21 @@ Recent: [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | 
 </details>
 
 ---
+
+## 2026-12-27
+
+*Sunday*
+
+1. [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) (joshstrange.com) - 870 points by [joshstrange](https://news.ycombinator.com/user?id=joshstrange), [400 comments](https://news.ycombinator.com/item?id=51074546)
+2. [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) (chunkofcoal.com) - 422 points by [matthewmatthew](https://news.ycombinator.com/user?id=matthewmatthew), [83 comments](https://news.ycombinator.com/item?id=51075712)
+3. [Everything I know about arithmetic tensor geometry](http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html) (blog.sigfpe.com) - 95 points by [u1hcw9nx](https://news.ycombinator.com/user?id=u1hcw9nx), [26 comments](https://news.ycombinator.com/item?id=51045308)
+4. [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) (eprint.iacr.org) - 525 points by [quantumauditlab](https://news.ycombinator.com/user?id=quantumauditlab), [165 comments](https://news.ycombinator.com/item?id=51072633)
+5. [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) (epoch.ai) - 335 points by [acossta](https://news.ycombinator.com/user?id=acossta), [265 comments](https://news.ycombinator.com/item?id=51073598)
+6. [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) (tinyapps.org) - 306 points by [_mpn_](https://news.ycombinator.com/user?id=_mpn_), [57 comments](https://news.ycombinator.com/item?id=51073734)
+7. [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) (events.ccc.de) - 207 points by [sebastian_z](https://news.ycombinator.com/user?id=sebastian_z), [99 comments](https://news.ycombinator.com/item?id=51074580)
+8. [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/) (hackerdude.tech) - 37 points by [Tiberium](https://news.ycombinator.com/user?id=Tiberium), [9 comments](https://news.ycombinator.com/item?id=51078422)
+9. [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) (asahilinux.org) - 437 points by [hjun1052](https://news.ycombinator.com/user?id=hjun1052), [180 comments](https://news.ycombinator.com/item?id=51072336)
+10. [MASS: Music Assistant Shelf Selector](https://beyondtheveg.co.uk/mass/) (beyondtheveg.co.uk) - 13 points by [zdw](https://news.ycombinator.com/user?id=zdw), [0 comments](https://news.ycombinator.com/item?id=51050428)
 
 ## 2026-12-26
 
