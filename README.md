@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22) | [Dec 21](#2026-12-21)
+Recent: [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22)
 
-### [2026](data/2026/) (359/361 days)
+### [2026](data/2026/) (360/362 days)
 
-[**December**](data/2026/12/) (27/27)
+[**December**](data/2026/12/) (28/28)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,6 +25,7 @@ Recent: [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | 
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
 | [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) | [**27**](#2026-12-27) |
+| [**28**](#2026-12-28) |  |  |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2195,6 +2196,21 @@ Recent: [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | 
 </details>
 
 ---
+
+## 2026-12-28
+
+*Monday*
+
+1. [Time to DeClaude](https://de-claude.net/) (de-claude.net) - 897 points by [hdjY28](https://news.ycombinator.com/user?id=hdjY28), [193 comments](https://news.ycombinator.com/item?id=51093837)
+2. [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) (lwn.net) - 497 points by [LawnGnome](https://news.ycombinator.com/user?id=LawnGnome), [233 comments](https://news.ycombinator.com/item?id=51093501)
+3. [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) (github.com) - 520 points by [prototo3](https://news.ycombinator.com/user?id=prototo3), [165 comments](https://news.ycombinator.com/item?id=51093851)
+4. [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) (edison-land.github.io) - 262 points by [hdjY28](https://news.ycombinator.com/user?id=hdjY28), [49 comments](https://news.ycombinator.com/item?id=51093899)
+5. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) (publicdomainreview.org) - 236 points by [ChrisArchitect](https://news.ycombinator.com/user?id=ChrisArchitect), [61 comments](https://news.ycombinator.com/item?id=51092981)
+6. [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) (petervijeh.com) - 65 points by [p-s-v](https://news.ycombinator.com/user?id=p-s-v), [15 comments](https://news.ycombinator.com/item?id=51095595)
+7. [Claymation with Three.js](https://github.com/fournarin/claymation) (github.com) - 550 points by [_doctor_love](https://news.ycombinator.com/user?id=_doctor_love), [98 comments](https://news.ycombinator.com/item?id=51090336)
+8. [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) (lava.security) - 414 points by [geerlingguy](https://news.ycombinator.com/user?id=geerlingguy), [92 comments](https://news.ycombinator.com/item?id=51090466)
+9. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) (fredgao.com) - 219 points by [airhangerf15](https://news.ycombinator.com/user?id=airhangerf15), [102 comments](https://news.ycombinator.com/item?id=51093131)
+10. [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation) (lamaterial.com) - 86 points by [Jimmc414](https://news.ycombinator.com/user?id=Jimmc414), [23 comments](https://news.ycombinator.com/item?id=51093891)
 
 ## 2026-12-27
 

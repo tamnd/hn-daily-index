@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-28 (Monday)](#2026-12-28)
 - [2026-12-27 (Sunday)](#2026-12-27)
 - [2026-12-26 (Saturday)](#2026-12-26)
 - [2026-12-25 (Friday)](#2026-12-25)
@@ -31,6 +32,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-28
+
+*Monday*
+
+1. [Time to DeClaude](https://de-claude.net/) (de-claude.net) - 897 points by [hdjY28](https://news.ycombinator.com/user?id=hdjY28), [193 comments](https://news.ycombinator.com/item?id=51093837)
+2. [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) (lwn.net) - 497 points by [LawnGnome](https://news.ycombinator.com/user?id=LawnGnome), [233 comments](https://news.ycombinator.com/item?id=51093501)
+3. [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) (github.com) - 520 points by [prototo3](https://news.ycombinator.com/user?id=prototo3), [165 comments](https://news.ycombinator.com/item?id=51093851)
+4. [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) (edison-land.github.io) - 262 points by [hdjY28](https://news.ycombinator.com/user?id=hdjY28), [49 comments](https://news.ycombinator.com/item?id=51093899)
+5. [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) (publicdomainreview.org) - 236 points by [ChrisArchitect](https://news.ycombinator.com/user?id=ChrisArchitect), [61 comments](https://news.ycombinator.com/item?id=51092981)
+6. [New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike](https://www.petervijeh.com/projects/cuba-strike) (petervijeh.com) - 65 points by [p-s-v](https://news.ycombinator.com/user?id=p-s-v), [15 comments](https://news.ycombinator.com/item?id=51095595)
+7. [Claymation with Three.js](https://github.com/fournarin/claymation) (github.com) - 550 points by [_doctor_love](https://news.ycombinator.com/user?id=_doctor_love), [98 comments](https://news.ycombinator.com/item?id=51090336)
+8. [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) (lava.security) - 414 points by [geerlingguy](https://news.ycombinator.com/user?id=geerlingguy), [92 comments](https://news.ycombinator.com/item?id=51090466)
+9. [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) (fredgao.com) - 219 points by [airhangerf15](https://news.ycombinator.com/user?id=airhangerf15), [102 comments](https://news.ycombinator.com/item?id=51093131)
+10. [Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders](https://lamaterial.com/p/x2-six-flags-investigation) (lamaterial.com) - 86 points by [Jimmc414](https://news.ycombinator.com/user?id=Jimmc414), [23 comments](https://news.ycombinator.com/item?id=51093891)
 
 ## 2026-12-27
 
