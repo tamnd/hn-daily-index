@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "score": 573,
+    "by": "MrFinch",
+    "descendants": 211,
+    "time": 1798574490
+  },
+  {
+    "rank": 2,
+    "id": 51109767,
+    "title": "Ask HN: Best short but information dense books?",
+    "url": "",
+    "score": 211,
+    "by": "ex-aws-dude",
+    "descendants": 166,
+    "time": 1798577458
+  },
+  {
+    "rank": 3,
+    "id": 51110905,
+    "title": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "score": 159,
+    "by": "chungusman",
+    "descendants": 85,
+    "time": 1798582148
+  },
+  {
+    "rank": 4,
+    "id": 51104011,
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "score": 1471,
+    "by": "acossta",
+    "descendants": 742,
+    "time": 1798553795
+  },
+  {
+    "rank": 5,
+    "id": 51111927,
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "score": 23,
+    "by": "notfried",
+    "descendants": 0,
+    "time": 1798587218
+  },
+  {
+    "rank": 6,
+    "id": 51106419,
+    "title": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "score": 537,
+    "by": "plurby",
+    "descendants": 229,
+    "time": 1798563377
+  },
+  {
+    "rank": 7,
+    "id": 51106581,
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "score": 114,
+    "by": "giuliomagnifico",
+    "descendants": 10,
+    "time": 1798563992
+  },
+  {
+    "rank": 8,
+    "id": 51109304,
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "score": 126,
+    "by": "agusnicco",
+    "descendants": 22,
+    "time": 1798575467
+  },
+  {
+    "rank": 9,
+    "id": 51098506,
+    "title": "A \u00a36 radar motion sensor that detects people through a closed door",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "score": 46,
+    "by": "titusblair",
+    "descendants": 8,
+    "time": 1798515419
+  },
+  {
+    "rank": 10,
+    "id": 51110347,
+    "title": "String operations are evil, pick a better data structure instead",
+    "url": "https://boppreh.com/strings",
+    "score": 46,
+    "by": "BoppreH",
+    "descendants": 15,
+    "time": 1798579752
+  }
+]

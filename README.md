@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23) | [Dec 22](#2026-12-22)
+Recent: [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23)
 
-### [2026](data/2026/) (360/362 days)
+### [2026](data/2026/) (361/363 days)
 
-[**December**](data/2026/12/) (28/28)
+[**December**](data/2026/12/) (29/29)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,7 +25,7 @@ Recent: [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | 
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
 | [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) | [**27**](#2026-12-27) |
-| [**28**](#2026-12-28) |  |  |  |  |  |  |
+| [**28**](#2026-12-28) | [**29**](#2026-12-29) |  |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2196,6 +2196,21 @@ Recent: [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | 
 </details>
 
 ---
+
+## 2026-12-29
+
+*Tuesday*
+
+1. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (wakefield.co) - 573 points by [MrFinch](https://news.ycombinator.com/user?id=MrFinch), [211 comments](https://news.ycombinator.com/item?id=51109070)
+2. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) - 211 points by [ex-aws-dude](https://news.ycombinator.com/user?id=ex-aws-dude), [166 comments](https://news.ycombinator.com/item?id=51109767)
+3. [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/) (hkattelu.com) - 159 points by [chungusman](https://news.ycombinator.com/user?id=chungusman), [85 comments](https://news.ycombinator.com/item?id=51110905)
+4. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) (blog.google) - 1.5k points by [acossta](https://news.ycombinator.com/user?id=acossta), [742 comments](https://news.ycombinator.com/item?id=51104011)
+5. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) (krebsonsecurity.com) - 23 points by [notfried](https://news.ycombinator.com/user?id=notfried), [0 comments](https://news.ycombinator.com/item?id=51111927)
+6. [Europe's Electricity, Live](https://380kv.eu/) (380kv.eu) - 537 points by [plurby](https://news.ycombinator.com/user?id=plurby), [229 comments](https://news.ycombinator.com/item?id=51106419)
+7. [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) (mainichi.jp) - 114 points by [giuliomagnifico](https://news.ycombinator.com/user?id=giuliomagnifico), [10 comments](https://news.ycombinator.com/item?id=51106581)
+8. [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9) (openwall.com) - 126 points by [agusnicco](https://news.ycombinator.com/user?id=agusnicco), [22 comments](https://news.ycombinator.com/item?id=51109304)
+9. [A £6 radar motion sensor that detects people through a closed door](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) (shkspr.mobi) - 46 points by [titusblair](https://news.ycombinator.com/user?id=titusblair), [8 comments](https://news.ycombinator.com/item?id=51098506)
+10. [String operations are evil, pick a better data structure instead](https://boppreh.com/strings) (boppreh.com) - 46 points by [BoppreH](https://news.ycombinator.com/user?id=BoppreH), [15 comments](https://news.ycombinator.com/item?id=51110347)
 
 ## 2026-12-28
 
