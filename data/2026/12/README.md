@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-30 (Wednesday)](#2026-12-30)
 - [2026-12-29 (Tuesday)](#2026-12-29)
 - [2026-12-28 (Monday)](#2026-12-28)
 - [2026-12-27 (Sunday)](#2026-12-27)
@@ -33,6 +34,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-30
+
+*Wednesday*
+
+1. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (csrc.nist.gov) - 143 points by [jacobedawson](https://news.ycombinator.com/user?id=jacobedawson), [45 comments](https://news.ycombinator.com/item?id=51125724)
+2. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) (ladybird.org) - 842 points by [frabjoused](https://news.ycombinator.com/user?id=frabjoused), [426 comments](https://news.ycombinator.com/item?id=51120999)
+3. [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127) (arxiv.org) - 67 points by [stinger](https://news.ycombinator.com/user?id=stinger), [17 comments](https://news.ycombinator.com/item?id=51125566)
+4. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) (jonathanlhuang.com) - 654 points by [jonathanhuang](https://news.ycombinator.com/user?id=jonathanhuang), [136 comments](https://news.ycombinator.com/item?id=51120884)
+5. [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html) (metzdowd.com) - 96 points by [upofadown](https://news.ycombinator.com/user?id=upofadown), [26 comments](https://news.ycombinator.com/item?id=51125003)
+6. [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) (nickdrozd.github.io) - 65 points by [nickdrozd](https://news.ycombinator.com/user?id=nickdrozd), [11 comments](https://news.ycombinator.com/item?id=51125212)
+7. [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (xeiaso.net) - 26 points by [xena](https://news.ycombinator.com/user?id=xena), [10 comments](https://news.ycombinator.com/item?id=51125868)
+8. [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) (chrs.wales) - 270 points by [speckx](https://news.ycombinator.com/user?id=speckx), [102 comments](https://news.ycombinator.com/item?id=51123718)
+9. [Down the USB-C rabbit hole](https://chuck.is/usb-c/) (chuck.is) - 283 points by [speckx](https://news.ycombinator.com/user?id=speckx), [168 comments](https://news.ycombinator.com/item?id=51121362)
+10. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) (github.com) - 353 points by [idempotent_](https://news.ycombinator.com/user?id=idempotent_), [115 comments](https://news.ycombinator.com/item?id=51120843)
 
 ## 2026-12-29
 

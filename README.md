@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24) | [Dec 23](#2026-12-23)
+Recent: [Dec 30](#2026-12-30) | [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24)
 
-### [2026](data/2026/) (361/363 days)
+### [2026](data/2026/) (362/364 days)
 
-[**December**](data/2026/12/) (29/29)
+[**December**](data/2026/12/) (30/30)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,7 +25,7 @@ Recent: [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | 
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
 | [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) | [**27**](#2026-12-27) |
-| [**28**](#2026-12-28) | [**29**](#2026-12-29) |  |  |  |  |  |
+| [**28**](#2026-12-28) | [**29**](#2026-12-29) | [**30**](#2026-12-30) |  |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2196,6 +2196,21 @@ Recent: [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | 
 </details>
 
 ---
+
+## 2026-12-30
+
+*Wednesday*
+
+1. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (csrc.nist.gov) - 143 points by [jacobedawson](https://news.ycombinator.com/user?id=jacobedawson), [45 comments](https://news.ycombinator.com/item?id=51125724)
+2. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) (ladybird.org) - 842 points by [frabjoused](https://news.ycombinator.com/user?id=frabjoused), [426 comments](https://news.ycombinator.com/item?id=51120999)
+3. [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127) (arxiv.org) - 67 points by [stinger](https://news.ycombinator.com/user?id=stinger), [17 comments](https://news.ycombinator.com/item?id=51125566)
+4. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) (jonathanlhuang.com) - 654 points by [jonathanhuang](https://news.ycombinator.com/user?id=jonathanhuang), [136 comments](https://news.ycombinator.com/item?id=51120884)
+5. [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html) (metzdowd.com) - 96 points by [upofadown](https://news.ycombinator.com/user?id=upofadown), [26 comments](https://news.ycombinator.com/item?id=51125003)
+6. [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html) (nickdrozd.github.io) - 65 points by [nickdrozd](https://news.ycombinator.com/user?id=nickdrozd), [11 comments](https://news.ycombinator.com/item?id=51125212)
+7. [How to Install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/) (xeiaso.net) - 26 points by [xena](https://news.ycombinator.com/user?id=xena), [10 comments](https://news.ycombinator.com/item?id=51125868)
+8. [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) (chrs.wales) - 270 points by [speckx](https://news.ycombinator.com/user?id=speckx), [102 comments](https://news.ycombinator.com/item?id=51123718)
+9. [Down the USB-C rabbit hole](https://chuck.is/usb-c/) (chuck.is) - 283 points by [speckx](https://news.ycombinator.com/user?id=speckx), [168 comments](https://news.ycombinator.com/item?id=51121362)
+10. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) (github.com) - 353 points by [idempotent_](https://news.ycombinator.com/user?id=idempotent_), [115 comments](https://news.ycombinator.com/item?id=51120843)
 
 ## 2026-12-29
 

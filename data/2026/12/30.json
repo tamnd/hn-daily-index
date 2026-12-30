@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 51125724,
+    "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "score": 143,
+    "by": "jacobedawson",
+    "descendants": 45,
+    "time": 1798670852
+  },
+  {
+    "rank": 2,
+    "id": 51120999,
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha/",
+    "score": 842,
+    "by": "frabjoused",
+    "descendants": 426,
+    "time": 1798649414
+  },
+  {
+    "rank": 3,
+    "id": 51125566,
+    "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "score": 67,
+    "by": "stinger",
+    "descendants": 17,
+    "time": 1798670087
+  },
+  {
+    "rank": 4,
+    "id": 51120884,
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "score": 654,
+    "by": "jonathanhuang",
+    "descendants": 136,
+    "time": 1798648709
+  },
+  {
+    "rank": 5,
+    "id": 51125003,
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "score": 96,
+    "by": "upofadown",
+    "descendants": 26,
+    "time": 1798667729
+  },
+  {
+    "rank": 6,
+    "id": 51125212,
+    "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "score": 65,
+    "by": "nickdrozd",
+    "descendants": 11,
+    "time": 1798668589
+  },
+  {
+    "rank": 7,
+    "id": 51125868,
+    "title": "How to Install Anubis on SteamOS",
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+    "score": 26,
+    "by": "xena",
+    "descendants": 10,
+    "time": 1798671652
+  },
+  {
+    "rank": 8,
+    "id": 51123718,
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "score": 270,
+    "by": "speckx",
+    "descendants": 102,
+    "time": 1798661543
+  },
+  {
+    "rank": 9,
+    "id": 51121362,
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "score": 283,
+    "by": "speckx",
+    "descendants": 168,
+    "time": 1798651288
+  },
+  {
+    "rank": 10,
+    "id": 51120843,
+    "title": "Shrooms.md \u2013 recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "score": 353,
+    "by": "idempotent_",
+    "descendants": 115,
+    "time": 1798648475
+  }
+]
