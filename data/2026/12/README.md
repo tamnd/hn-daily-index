@@ -2,6 +2,7 @@
 
 Top 10 Hacker News stories for each day in December 2026.
 
+- [2026-12-31 (Thursday)](#2026-12-31)
 - [2026-12-30 (Wednesday)](#2026-12-30)
 - [2026-12-29 (Tuesday)](#2026-12-29)
 - [2026-12-28 (Monday)](#2026-12-28)
@@ -34,6 +35,21 @@ Top 10 Hacker News stories for each day in December 2026.
 - [2026-12-01 (Tuesday)](#2026-12-01)
 
 ---
+
+## 2026-12-31
+
+*Thursday*
+
+1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (river.ai) - 466 points by [jasondavies](https://news.ycombinator.com/user?id=jasondavies), [107 comments](https://news.ycombinator.com/item?id=51136885)
+2. [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) (science.org) - 73 points by [EA-3167](https://news.ycombinator.com/user?id=EA-3167), [41 comments](https://news.ycombinator.com/item?id=51139415)
+3. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (github.com) - 574 points by [saaaaaam](https://news.ycombinator.com/user?id=saaaaaam), [527 comments](https://news.ycombinator.com/item?id=51134890)
+4. [Open Problems in History](https://historyproblems.com/about) (historyproblems.com) - 41 points by [whythismatters](https://news.ycombinator.com/user?id=whythismatters), [13 comments](https://news.ycombinator.com/item?id=51139625)
+5. [Grok 5](https://spacexsi.com/news/grok-5) (spacexsi.com) - 560 points by [jdoliner](https://news.ycombinator.com/user?id=jdoliner), [396 comments](https://news.ycombinator.com/item?id=51138528)
+6. [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) - 104 points by [matt3210](https://news.ycombinator.com/user?id=matt3210), [66 comments](https://news.ycombinator.com/item?id=51139671)
+7. [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/) (bitslog.com) - 32 points by [leonidasv](https://news.ycombinator.com/user?id=leonidasv), [0 comments](https://news.ycombinator.com/item?id=51139488)
+8. [Fil-C Forks](https://fil-c.org/forks) (fil-c.org) - 37 points by [pizlonator](https://news.ycombinator.com/user?id=pizlonator), [1 comments](https://news.ycombinator.com/item?id=51139180)
+9. [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (mooth.ai) - 1.3k points by [ff00rr](https://news.ycombinator.com/user?id=ff00rr), [449 comments](https://news.ycombinator.com/item?id=51133672)
+10. [No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/) (journal.stuffwithstuff.com) - 37 points by [ingve](https://news.ycombinator.com/user?id=ingve), [19 comments](https://news.ycombinator.com/item?id=51138678)
 
 ## 2026-12-30
 

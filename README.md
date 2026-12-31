@@ -13,11 +13,11 @@ A daily archive of the top 10 stories on [Hacker News](https://news.ycombinator.
 ## Contents
 
 
-Recent: [Dec 30](#2026-12-30) | [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25) | [Dec 24](#2026-12-24)
+Recent: [Dec 31](#2026-12-31) | [Dec 30](#2026-12-30) | [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | [Dec 27](#2026-12-27) | [Dec 26](#2026-12-26) | [Dec 25](#2026-12-25)
 
-### [2026](data/2026/) (362/364 days)
+### [2026](data/2026/) (363/365 days)
 
-[**December**](data/2026/12/) (30/30)
+[**December**](data/2026/12/) (31/31)
 
 | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,7 +25,7 @@ Recent: [Dec 30](#2026-12-30) | [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | 
 | [**7**](#2026-12-07) | [**8**](#2026-12-08) | [**9**](#2026-12-09) | [**10**](#2026-12-10) | [**11**](#2026-12-11) | [**12**](#2026-12-12) | [**13**](#2026-12-13) |
 | [**14**](#2026-12-14) | [**15**](#2026-12-15) | [**16**](#2026-12-16) | [**17**](#2026-12-17) | [**18**](#2026-12-18) | [**19**](#2026-12-19) | [**20**](#2026-12-20) |
 | [**21**](#2026-12-21) | [**22**](#2026-12-22) | [**23**](#2026-12-23) | [**24**](#2026-12-24) | [**25**](#2026-12-25) | [**26**](#2026-12-26) | [**27**](#2026-12-27) |
-| [**28**](#2026-12-28) | [**29**](#2026-12-29) | [**30**](#2026-12-30) |  |  |  |  |
+| [**28**](#2026-12-28) | [**29**](#2026-12-29) | [**30**](#2026-12-30) | [**31**](#2026-12-31) |  |  |  |
 
 [**November**](data/2026/11/) (30/30)
 
@@ -2196,6 +2196,21 @@ Recent: [Dec 30](#2026-12-30) | [Dec 29](#2026-12-29) | [Dec 28](#2026-12-28) | 
 </details>
 
 ---
+
+## 2026-12-31
+
+*Thursday*
+
+1. [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (river.ai) - 466 points by [jasondavies](https://news.ycombinator.com/user?id=jasondavies), [107 comments](https://news.ycombinator.com/item?id=51136885)
+2. [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) (science.org) - 73 points by [EA-3167](https://news.ycombinator.com/user?id=EA-3167), [41 comments](https://news.ycombinator.com/item?id=51139415)
+3. [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (github.com) - 574 points by [saaaaaam](https://news.ycombinator.com/user?id=saaaaaam), [527 comments](https://news.ycombinator.com/item?id=51134890)
+4. [Open Problems in History](https://historyproblems.com/about) (historyproblems.com) - 41 points by [whythismatters](https://news.ycombinator.com/user?id=whythismatters), [13 comments](https://news.ycombinator.com/item?id=51139625)
+5. [Grok 5](https://spacexsi.com/news/grok-5) (spacexsi.com) - 560 points by [jdoliner](https://news.ycombinator.com/user?id=jdoliner), [396 comments](https://news.ycombinator.com/item?id=51138528)
+6. [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) - 104 points by [matt3210](https://news.ycombinator.com/user?id=matt3210), [66 comments](https://news.ycombinator.com/item?id=51139671)
+7. [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/) (bitslog.com) - 32 points by [leonidasv](https://news.ycombinator.com/user?id=leonidasv), [0 comments](https://news.ycombinator.com/item?id=51139488)
+8. [Fil-C Forks](https://fil-c.org/forks) (fil-c.org) - 37 points by [pizlonator](https://news.ycombinator.com/user?id=pizlonator), [1 comments](https://news.ycombinator.com/item?id=51139180)
+9. [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (mooth.ai) - 1.3k points by [ff00rr](https://news.ycombinator.com/user?id=ff00rr), [449 comments](https://news.ycombinator.com/item?id=51133672)
+10. [No One Knows What's Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/) (journal.stuffwithstuff.com) - 37 points by [ingve](https://news.ycombinator.com/user?id=ingve), [19 comments](https://news.ycombinator.com/item?id=51138678)
 
 ## 2026-12-30
 
