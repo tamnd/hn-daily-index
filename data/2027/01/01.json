@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "id": 51147014,
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "url": "",
+    "score": 117,
+    "by": "newswangerd",
+    "descendants": 141,
+    "time": 1798812739
+  },
+  {
+    "rank": 2,
+    "id": 51148915,
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "score": 627,
+    "by": "lasajar",
+    "descendants": 213,
+    "time": 1798823218
+  },
+  {
+    "rank": 3,
+    "id": 51146566,
+    "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+    "url": "https://ooopsie.dev/",
+    "score": 136,
+    "by": "mattgodbolt",
+    "descendants": 89,
+    "time": 1798810159
+  },
+  {
+    "rank": 4,
+    "id": 51151577,
+    "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "score": 123,
+    "by": "ChrisArchitect",
+    "descendants": 35,
+    "time": 1798834456
+  },
+  {
+    "rank": 5,
+    "id": 51152038,
+    "title": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "score": 100,
+    "by": "freelaptops",
+    "descendants": 24,
+    "time": 1798836843
+  },
+  {
+    "rank": 6,
+    "id": 51092557,
+    "title": "Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+    "score": 53,
+    "by": "wondersky",
+    "descendants": 10,
+    "time": 1798484961
+  },
+  {
+    "rank": 7,
+    "id": 51147917,
+    "title": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "score": 430,
+    "by": "lokicik",
+    "descendants": 422,
+    "time": 1798818182
+  },
+  {
+    "rank": 8,
+    "id": 51148809,
+    "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+    "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+    "score": 36,
+    "by": "titusblair",
+    "descendants": 2,
+    "time": 1798822698
+  },
+  {
+    "rank": 9,
+    "id": 51146184,
+    "title": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "score": 840,
+    "by": "michalc",
+    "descendants": 193,
+    "time": 1798807570
+  },
+  {
+    "rank": 10,
+    "id": 51150413,
+    "title": "Tell HN: Travis CI shutting down by July 2027",
+    "url": "",
+    "score": 287,
+    "by": "smsm42",
+    "descendants": 80,
+    "time": 1798829315
+  }
+]
